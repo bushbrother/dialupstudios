@@ -1,5 +1,5 @@
 {
- "_contentVersion": 21,
+ "_contentVersion": 22,
  "ranks.1.title": "Stagiaire de troisième",
  "ranks.1.flavour": "Une chaise empruntée et un badge.",
  "ranks.2.title": "Porteur de thé",
@@ -1360,5 +1360,19 @@
  "events.heatwave_2027.intro.lines.5.you": "Et si je rate un jour ?",
  "events.heatwave_2027.intro.lines.6.rec": "Il se verrouille, mais tu peux le rouvrir. Fais les sept et la Glace à l'eau en or est à toi.",
  "events.heatwave_2027.intro.lines.7.you": "Il fond ?",
- "events.heatwave_2027.intro.lines.8.rec": "Il est en or massif, donc non. Contrairement à tout le reste ici."
+ "events.heatwave_2027.intro.lines.8.rec": "Il est en or massif, donc non. Contrairement à tout le reste ici.",
+ "events.bonfire_2027.title": "La fête de la Guy Fawkes",
+ "events.bonfire_2027.description": "Souvenez-vous, souvenez-vous... Kudos de bureau doublés toute la semaine !",
+ "events.bonfire_2027.jobs.ev_sparklers_27.name": "Distribuer les cierges magiques",
+ "events.bonfire_2027.jobs.ev_sparklers_27.flavour": "Les gants, s'il te plaît.",
+ "events.bonfire_2027.jobs.ev_guy_27.name": "Fabriquer l'effigie",
+ "events.bonfire_2027.jobs.ev_guy_27.flavour": "Vieux costume des objets trouvés.",
+ "events.bonfire_2027.intro.heading": "LA FÊTE DE LA GUY FAWKES",
+ "events.bonfire_2027.intro.beckon": "Souvenez-vous !",
+ "events.bonfire_2027.intro.lines.1.rec": "Souvenez-vous, souvenez-vous... c'est la semaine de la Guy Fawkes ! Kudos doublés jusqu'au 8.",
+ "events.bonfire_2027.intro.lines.2.you": "On a le droit aux feux d'artifice au bureau ?",
+ "events.bonfire_2027.intro.lines.3.rec": "Absolument pas. Les services généraux ont installé un stand de cierges magiques près des ascenseurs. Gants obligatoires.",
+ "events.bonfire_2027.intro.lines.4.rec": "Distribue des cierges magiques et fabrique le Guy : fais 400 tâches de la Guy Fawkes avant la fin de la semaine.",
+ "events.bonfire_2027.intro.lines.5.you": "Et ensuite ?",
+ "events.bonfire_2027.intro.lines.6.rec": "40 trombones dorés. Puis feu d'artifice depuis le toit, si Ron trouve la clé."
 }

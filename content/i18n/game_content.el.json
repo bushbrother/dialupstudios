@@ -1,5 +1,5 @@
 {
- "_contentVersion": 21,
+ "_contentVersion": 22,
  "ranks.1.title": "Μαθητής σε πρακτική",
  "ranks.1.flavour": "Μια δανεική καρέκλα και ένα κορδόνι με κάρτα.",
  "ranks.2.title": "Κουβαλητής τσαγιού",
@@ -1365,5 +1365,19 @@
  "events.heatwave_2027.intro.lines.5.you": "Κι αν χάσω μια μέρα;",
  "events.heatwave_2027.intro.lines.6.rec": "Κλειδώνει, αλλά μπορείς να την ξανανοίξεις. Κάνε και τις επτά και το Χρυσό γρανιτάκι είναι δικό σου.",
  "events.heatwave_2027.intro.lines.7.you": "Λιώνει;",
- "events.heatwave_2027.intro.lines.8.rec": "Είναι από ατόφιο χρυσάφι, οπότε όχι. Σε αντίθεση με όλα τα άλλα εδώ μέσα."
+ "events.heatwave_2027.intro.lines.8.rec": "Είναι από ατόφιο χρυσάφι, οπότε όχι. Σε αντίθεση με όλα τα άλλα εδώ μέσα.",
+ "events.bonfire_2027.title": "Γιορτή της Νύχτας του Guy Fawkes",
+ "events.bonfire_2027.description": "Θυμηθείτε, θυμηθείτε... διπλό Κύρος Γραφείου όλη την εβδομάδα!",
+ "events.bonfire_2027.jobs.ev_sparklers_27.name": "Μοίρασε πυροτεχνήματα χειρός",
+ "events.bonfire_2027.jobs.ev_sparklers_27.flavour": "Γάντια, παρακαλώ.",
+ "events.bonfire_2027.jobs.ev_guy_27.name": "Φτιάξε το ομοίωμα",
+ "events.bonfire_2027.jobs.ev_guy_27.flavour": "Παλιό κοστούμι από τα απολεσθέντα.",
+ "events.bonfire_2027.intro.heading": "ΓΙΟΡΤΗ ΤΗΣ ΝΥΧΤΑΣ ΤΟΥ GUY FAWKES",
+ "events.bonfire_2027.intro.beckon": "Θυμηθείτε, θυμηθείτε!",
+ "events.bonfire_2027.intro.lines.1.rec": "Θυμηθείτε, θυμηθείτε... είναι η εβδομάδα του Guy Fawkes! Διπλά Kudos μέχρι τις 8.",
+ "events.bonfire_2027.intro.lines.2.you": "Επιτρέπονται πυροτεχνήματα στο γραφείο;",
+ "events.bonfire_2027.intro.lines.3.rec": "Σε καμία περίπτωση. Η συντήρηση έστησε σταθμό με βεγγαλικά δίπλα στα ασανσέρ. Γάντια, παρακαλώ.",
+ "events.bonfire_2027.intro.lines.4.rec": "Μοίρασε βεγγαλικά και φτιάξε τον Guy: κάνε 400 δουλειές του Guy Fawkes πριν τελειώσει η εβδομάδα.",
+ "events.bonfire_2027.intro.lines.5.you": "Και μετά;",
+ "events.bonfire_2027.intro.lines.6.rec": "40 χρυσοί συνδετήρες. Μετά πυροτεχνήματα από την ταράτσα, αν βρει ο Ron το κλειδί."
 }

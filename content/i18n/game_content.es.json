@@ -1,5 +1,5 @@
 {
- "_contentVersion": 21,
+ "_contentVersion": 22,
  "ranks.1.title": "Chaval de prácticas",
  "ranks.1.flavour": "Una silla prestada y una acreditación.",
  "ranks.2.title": "Recadero del té",
@@ -1361,5 +1361,19 @@
  "events.heatwave_2027.intro.lines.5.you": "¿Y si me salto un día?",
  "events.heatwave_2027.intro.lines.6.rec": "Se bloquea, pero puedes reabrirlo. Haz los siete y el Polo de hielo dorado es tuyo.",
  "events.heatwave_2027.intro.lines.7.you": "¿Se derrite?",
- "events.heatwave_2027.intro.lines.8.rec": "Es de oro macizo, así que no. A diferencia de todo lo demás aquí."
+ "events.heatwave_2027.intro.lines.8.rec": "Es de oro macizo, así que no. A diferencia de todo lo demás aquí.",
+ "events.bonfire_2027.title": "Fiesta de la Noche de Guy Fawkes",
+ "events.bonfire_2027.description": "Recordad, recordad... ¡Kudos de oficina dobles toda la semana!",
+ "events.bonfire_2027.jobs.ev_sparklers_27.name": "Repartir bengalas",
+ "events.bonfire_2027.jobs.ev_sparklers_27.flavour": "Guantes puestos, por favor.",
+ "events.bonfire_2027.jobs.ev_guy_27.name": "Hacer el muñeco",
+ "events.bonfire_2027.jobs.ev_guy_27.flavour": "Un traje viejo de objetos perdidos.",
+ "events.bonfire_2027.intro.heading": "FIESTA DE LA NOCHE DE GUY FAWKES",
+ "events.bonfire_2027.intro.beckon": "¡Recordad, recordad!",
+ "events.bonfire_2027.intro.lines.1.rec": "Recordad, recordad... ¡es la semana de Guy Fawkes! Kudos dobles hasta el día 8.",
+ "events.bonfire_2027.intro.lines.2.you": "¿Se pueden tirar fuegos artificiales en la oficina?",
+ "events.bonfire_2027.intro.lines.3.rec": "Ni hablar. Mantenimiento ha puesto un puesto de bengalas junto a los ascensores. Guantes, por favor.",
+ "events.bonfire_2027.intro.lines.4.rec": "Reparte bengalas y construye el Guy: haz 400 tareas de Guy Fawkes antes de que acabe la semana.",
+ "events.bonfire_2027.intro.lines.5.you": "¿Y luego?",
+ "events.bonfire_2027.intro.lines.6.rec": "40 clips dorados. Y luego fuegos artificiales desde la azotea, si Ron encuentra la llave."
 }

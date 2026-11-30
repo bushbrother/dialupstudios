@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "contentVersion": 21,
+  "contentVersion": 22,
   "gameTitle": "Out of Office",
   "company": "Synergex plc",
   "economy": {
@@ -5475,6 +5475,77 @@
           {
             "who": "rec",
             "text": "It's solid gold, so no. Unlike everything else in here."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bonfire_2027",
+      "title": "Bonfire Night Bash",
+      "description": "Remember, remember... double Office Kudos all week!",
+      "startUtc": "2027-11-01T00:00:00Z",
+      "endUtc": "2027-11-09T00:00:00Z",
+      "bannerColor": "#FF7A1A",
+      "cashMult": 1.0,
+      "kudosMult": 2.0,
+      "speedMult": 1.0,
+      "bonusTasks": [
+        {
+          "id": "ev_sparklers_27",
+          "name": "Hand Out Sparklers",
+          "flavour": "Gloves on, please.",
+          "unlockRank": 1,
+          "baseDurationSec": 30,
+          "baseCash": 1,
+          "baseKudos": 2,
+          "baseCost": 2,
+          "costGrowth": 1.15,
+          "icon": "spark"
+        },
+        {
+          "id": "ev_guy_27",
+          "name": "Build the Guy",
+          "flavour": "Old suit from lost property.",
+          "unlockRank": 1,
+          "baseDurationSec": 120,
+          "baseCash": 14,
+          "baseKudos": 12,
+          "baseCost": 6,
+          "costGrowth": 1.15,
+          "icon": "guy"
+        }
+      ],
+      "goalCycles": 400,
+      "goalRewardGems": 40,
+      "pricedInPayMinutes": true,
+      "intro": {
+        "heading": "BONFIRE NIGHT BASH",
+        "beckon": "Remember, remember!",
+        "stage": "bonfire",
+        "lines": [
+          {
+            "who": "rec",
+            "text": "Remember, remember... it's Bonfire Night week! Double Office Kudos until the 8th."
+          },
+          {
+            "who": "you",
+            "text": "Are we allowed fireworks in the office?"
+          },
+          {
+            "who": "rec",
+            "text": "Absolutely not. Facilities have put a sparkler station by the lifts. Gloves on, please."
+          },
+          {
+            "who": "rec",
+            "text": "Hand out sparklers and build the Guy: do 400 of the bonfire jobs before the week's out."
+          },
+          {
+            "who": "you",
+            "text": "And then?"
+          },
+          {
+            "who": "rec",
+            "text": "40 golden paperclips. Then fireworks from the roof, if Ron can find the key."
           }
         ]
       }

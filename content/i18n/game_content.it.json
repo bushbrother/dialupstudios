@@ -1,5 +1,5 @@
 {
- "_contentVersion": 21,
+ "_contentVersion": 22,
  "ranks.1.title": "Ragazzo in stage",
  "ranks.1.flavour": "Una sedia in prestito e un badge.",
  "ranks.2.title": "Portatore di tè",
@@ -1360,5 +1360,19 @@
  "events.heatwave_2027.intro.lines.5.you": "E se salto un giorno?",
  "events.heatwave_2027.intro.lines.6.rec": "Si blocca, ma puoi riaprirlo. Falli tutti e sette e il Ghiacciolo d'oro è tuo.",
  "events.heatwave_2027.intro.lines.7.you": "Si scioglie?",
- "events.heatwave_2027.intro.lines.8.rec": "È d'oro massiccio, quindi no. A differenza di tutto il resto qui."
+ "events.heatwave_2027.intro.lines.8.rec": "È d'oro massiccio, quindi no. A differenza di tutto il resto qui.",
+ "events.bonfire_2027.title": "Festa della notte di Guy Fawkes",
+ "events.bonfire_2027.description": "Ricordate, ricordate... Kudos d'ufficio doppi per tutta la settimana!",
+ "events.bonfire_2027.jobs.ev_sparklers_27.name": "Distribuire le stelline",
+ "events.bonfire_2027.jobs.ev_sparklers_27.flavour": "Guanti, per favore.",
+ "events.bonfire_2027.jobs.ev_guy_27.name": "Costruire il fantoccio",
+ "events.bonfire_2027.jobs.ev_guy_27.flavour": "Un vecchio completo dagli oggetti smarriti.",
+ "events.bonfire_2027.intro.heading": "FESTA DELLA NOTTE DI GUY FAWKES",
+ "events.bonfire_2027.intro.beckon": "Ricordate, ricordate!",
+ "events.bonfire_2027.intro.lines.1.rec": "Ricordate, ricordate... è la settimana di Guy Fawkes! Kudos doppi fino all'8.",
+ "events.bonfire_2027.intro.lines.2.you": "Si possono fare i fuochi d'artificio in ufficio?",
+ "events.bonfire_2027.intro.lines.3.rec": "Assolutamente no. I servizi generali hanno messo una postazione di stelline vicino agli ascensori. Guanti, per favore.",
+ "events.bonfire_2027.intro.lines.4.rec": "Distribuisci stelline e costruisci il Guy: fai 400 compiti di Guy Fawkes prima che finisca la settimana.",
+ "events.bonfire_2027.intro.lines.5.you": "E poi?",
+ "events.bonfire_2027.intro.lines.6.rec": "40 graffette d'oro. Poi fuochi d'artificio dal tetto, se Ron trova la chiave."
 }

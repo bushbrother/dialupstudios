@@ -1,5 +1,5 @@
 {
- "_contentVersion": 21,
+ "_contentVersion": 22,
  "ranks.1.title": "Schulpraktikant",
  "ranks.1.flavour": "Ein geliehener Stuhl und ein Ausweisband.",
  "ranks.2.title": "Teebote",
@@ -1354,5 +1354,19 @@
  "events.heatwave_2027.intro.lines.5.you": "Und wenn ich einen Tag verpasse?",
  "events.heatwave_2027.intro.lines.6.rec": "Er wird gesperrt, aber du kannst ihn wieder öffnen. Schaff alle sieben, und das Goldene Wassereis gehört dir.",
  "events.heatwave_2027.intro.lines.7.you": "Schmilzt es?",
- "events.heatwave_2027.intro.lines.8.rec": "Es ist aus massivem Gold, also nein. Im Gegensatz zu allem anderen hier."
+ "events.heatwave_2027.intro.lines.8.rec": "Es ist aus massivem Gold, also nein. Im Gegensatz zu allem anderen hier.",
+ "events.bonfire_2027.title": "Guy-Fawkes-Party",
+ "events.bonfire_2027.description": "Denkt dran, denkt dran... die ganze Woche doppelte Büro-Kudos!",
+ "events.bonfire_2027.jobs.ev_sparklers_27.name": "Wunderkerzen verteilen",
+ "events.bonfire_2027.jobs.ev_sparklers_27.flavour": "Handschuhe an, bitte.",
+ "events.bonfire_2027.jobs.ev_guy_27.name": "Die Strohpuppe bauen",
+ "events.bonfire_2027.jobs.ev_guy_27.flavour": "Alter Anzug aus dem Fundbüro.",
+ "events.bonfire_2027.intro.heading": "GUY-FAWKES-PARTY",
+ "events.bonfire_2027.intro.beckon": "Denkt dran, denkt dran!",
+ "events.bonfire_2027.intro.lines.1.rec": "Denkt dran, denkt dran... es ist Guy-Fawkes-Woche! Doppelte Büro-Kudos bis zum 8.",
+ "events.bonfire_2027.intro.lines.2.you": "Dürfen wir im Büro Feuerwerk zünden?",
+ "events.bonfire_2027.intro.lines.3.rec": "Auf keinen Fall. Die Haustechnik hat bei den Aufzügen eine Wunderkerzen-Station aufgebaut. Handschuhe an, bitte.",
+ "events.bonfire_2027.intro.lines.4.rec": "Verteile Wunderkerzen und bau den Guy: Erledige 400 Guy-Fawkes-Aufgaben, bevor die Woche um ist.",
+ "events.bonfire_2027.intro.lines.5.you": "Und dann?",
+ "events.bonfire_2027.intro.lines.6.rec": "40 goldene Büroklammern. Dann Feuerwerk vom Dach, wenn Ron den Schlüssel findet."
 }
