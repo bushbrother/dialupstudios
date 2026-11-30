@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "contentVersion": 20,
+  "contentVersion": 21,
   "gameTitle": "Out of Office",
   "company": "Synergex plc",
   "economy": {
@@ -5130,7 +5130,46 @@
       "finalRewardGems": 15,
       "trophyName": "Golden Heart",
       "pricedInPayMinutes": true,
-      "trophyIcon": "heart"
+      "trophyIcon": "heart",
+      "intro": {
+        "heading": "LOVE IS IN THE AIR (CON)",
+        "beckon": "Psst! Love's in the air!",
+        "stage": "valentine",
+        "lines": [
+          {
+            "who": "rec",
+            "text": "Love is in the air! Well, it's in the brochure. Office Kudos x1.5 for a fortnight."
+          },
+          {
+            "who": "you",
+            "text": "And what do I have to do for it?"
+          },
+          {
+            "who": "rec",
+            "text": "A job a day for seven days: cards first, then carnation grams, then speed networking."
+          },
+          {
+            "who": "rec",
+            "text": "Do each day's job on the day or it locks. You can reopen it, but it's a faff."
+          },
+          {
+            "who": "you",
+            "text": "Speed networking? Isn't that just speed dating with lanyards?"
+          },
+          {
+            "who": "rec",
+            "text": "HR asked me not to answer that. Finish all seven and the Golden Heart is yours."
+          },
+          {
+            "who": "you",
+            "text": "Any cards for me?"
+          },
+          {
+            "who": "rec",
+            "text": "One. Unsigned. It smells of Gary's aftershave."
+          }
+        ]
+      }
     },
     {
       "id": "easter_2027",
@@ -5245,7 +5284,46 @@
       "finalRewardGems": 15,
       "trophyName": "Golden Egg",
       "pricedInPayMinutes": true,
-      "trophyIcon": "egg"
+      "trophyIcon": "egg",
+      "intro": {
+        "heading": "THE GREAT EASTER EGG HUNT",
+        "beckon": "Egg-citing news!",
+        "stage": "easter",
+        "lines": [
+          {
+            "who": "rec",
+            "text": "The Great Easter Egg Hunt is on! Synbux x1.25 for a fortnight, and a job a day for seven days."
+          },
+          {
+            "who": "you",
+            "text": "Please tell me I get to eat some of the eggs."
+          },
+          {
+            "who": "rec",
+            "text": "On days 2, 4 and 6 you'll have to find the eggs first. Facilities have hidden them all over the building."
+          },
+          {
+            "who": "rec",
+            "text": "One's always on your own floor, and another's somewhere you swipe up or down to see. The rest could be anywhere you've been."
+          },
+          {
+            "who": "you",
+            "text": "How am I meant to spot a tiny egg in this place?"
+          },
+          {
+            "who": "rec",
+            "text": "They glint now and then, more after 6pm. The EGGS button counts them and says how long's left."
+          },
+          {
+            "who": "rec",
+            "text": "Miss a day and it locks, though you can reopen it. Finish all seven for the Golden Egg."
+          },
+          {
+            "who": "you",
+            "text": "Right. I'll start with the biscuit tin."
+          }
+        ]
+      }
     },
     {
       "id": "heatwave_2027",
@@ -5360,7 +5438,46 @@
       "finalRewardGems": 15,
       "trophyName": "Golden Ice Lolly",
       "pricedInPayMinutes": true,
-      "trophyIcon": "lolly"
+      "trophyIcon": "lolly",
+      "intro": {
+        "heading": "HEATWAVE!",
+        "beckon": "Is it hot in here?",
+        "stage": "heatwave",
+        "lines": [
+          {
+            "who": "rec",
+            "text": "It's 34 degrees, the air con's making a noise like a goose, and Accounts have got a paddling pool."
+          },
+          {
+            "who": "you",
+            "text": "That explains all the shorts."
+          },
+          {
+            "who": "rec",
+            "text": "Upside: everything runs x1.25 faster for a fortnight. It's the only thing that does."
+          },
+          {
+            "who": "rec",
+            "text": "A job a day for seven days: fix the air con, then ice-cream runs, then fill the pool."
+          },
+          {
+            "who": "you",
+            "text": "And if I miss a day?"
+          },
+          {
+            "who": "rec",
+            "text": "It locks, but you can reopen it. Do all seven and the Golden Ice Lolly is yours."
+          },
+          {
+            "who": "you",
+            "text": "Does it melt?"
+          },
+          {
+            "who": "rec",
+            "text": "It's solid gold, so no. Unlike everything else in here."
+          }
+        ]
+      }
     }
   ],
   "hunts": [
