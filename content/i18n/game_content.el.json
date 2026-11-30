@@ -1,5 +1,5 @@
 {
- "_contentVersion": 24,
+ "_contentVersion": 25,
  "ranks.1.title": "Μαθητής σε πρακτική",
  "ranks.1.flavour": "Μια δανεική καρέκλα και ένα κορδόνι με κάρτα.",
  "ranks.2.title": "Κουβαλητής τσαγιού",
@@ -1398,5 +1398,9 @@
  "events.bonfire_2027.intro.lines.5.you": "Κι αν χάσω μια μέρα;",
  "events.bonfire_2027.intro.lines.6.rec": "Κλειδώνει, αλλά μπορείς να την ξανανοίξεις. Τελείωσε και τις επτά και ο Χρυσός πύραυλος είναι δικός σου.",
  "events.bonfire_2027.intro.lines.7.you": "Απογειώνεται;",
- "events.bonfire_2027.intro.lines.8.rec": "Όχι σε εσωτερικό χώρο. Το έλεγξε ο Ron."
+ "events.bonfire_2027.intro.lines.8.rec": "Όχι σε εσωτερικό χώρο. Το έλεγξε ο Ron.",
+ "events.bonfire_2027.outro.heading": "ΘΥΜΗΘΕΙΤΕ, ΘΥΜΗΘΕΙΤΕ",
+ "events.bonfire_2027.outro.lines.1.rec": "Και οι επτά έγιναν και το ομοίωμα τελείωσε. Ο Ron βρήκε το κλειδί της ταράτσας. Όλοι πάνω!",
+ "events.bonfire_2027.outro.lines.2.you": "Ωωω!",
+ "events.bonfire_2027.outro.lines.3.rec": "Καλή Νύχτα του Guy Fawkes! Του χρόνου πάλι. Αν μας αφήσει η συντήρηση."
 }

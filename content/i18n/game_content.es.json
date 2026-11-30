@@ -1,5 +1,5 @@
 {
- "_contentVersion": 24,
+ "_contentVersion": 25,
  "ranks.1.title": "Chaval de prácticas",
  "ranks.1.flavour": "Una silla prestada y una acreditación.",
  "ranks.2.title": "Recadero del té",
@@ -1394,5 +1394,9 @@
  "events.bonfire_2027.intro.lines.5.you": "¿Y si me salto un día?",
  "events.bonfire_2027.intro.lines.6.rec": "Se bloquea, pero puedes reabrirlo. Termina los siete y el Cohete de oro es tuyo.",
  "events.bonfire_2027.intro.lines.7.you": "¿Despega?",
- "events.bonfire_2027.intro.lines.8.rec": "No en interiores. Ron lo ha comprobado."
+ "events.bonfire_2027.intro.lines.8.rec": "No en interiores. Ron lo ha comprobado.",
+ "events.bonfire_2027.outro.heading": "RECORDAD, RECORDAD",
+ "events.bonfire_2027.outro.lines.1.rec": "Las siete hechas y el muñeco terminado. Ron ha encontrado la llave de la azotea. ¡Todos arriba!",
+ "events.bonfire_2027.outro.lines.2.you": "¡Oooh!",
+ "events.bonfire_2027.outro.lines.3.rec": "¡Feliz noche de Guy Fawkes! El año que viene, más. Si Mantenimiento nos deja."
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "contentVersion": 24,
+  "contentVersion": 25,
   "gameTitle": "Out of Office",
   "company": "Synergex plc",
   "economy": {
@@ -5593,6 +5593,24 @@
       "trophyName": "Golden Rocket",
       "pricedInPayMinutes": true,
       "trophyIcon": "rocket",
+      "outro": {
+        "heading": "REMEMBER, REMEMBER",
+        "stage": "fireworks",
+        "lines": [
+          {
+            "who": "rec",
+            "text": "That's all seven done and the Guy's finished. Ron's found the key to the roof. Everyone up!"
+          },
+          {
+            "who": "you",
+            "text": "Ooh!"
+          },
+          {
+            "who": "rec",
+            "text": "Happy Bonfire Night! Same time next year. Assuming Facilities let us."
+          }
+        ]
+      },
       "intro": {
         "heading": "BONFIRE NIGHT BASH",
         "beckon": "Remember, remember!",

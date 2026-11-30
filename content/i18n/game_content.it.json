@@ -1,5 +1,5 @@
 {
- "_contentVersion": 24,
+ "_contentVersion": 25,
  "ranks.1.title": "Ragazzo in stage",
  "ranks.1.flavour": "Una sedia in prestito e un badge.",
  "ranks.2.title": "Portatore di tè",
@@ -1393,5 +1393,9 @@
  "events.bonfire_2027.intro.lines.5.you": "E se salto un giorno?",
  "events.bonfire_2027.intro.lines.6.rec": "Si blocca, ma puoi riaprirlo. Finiscili tutti e sette e il Razzo d'oro è tuo.",
  "events.bonfire_2027.intro.lines.7.you": "Decolla?",
- "events.bonfire_2027.intro.lines.8.rec": "Non al chiuso. Ron ha controllato."
+ "events.bonfire_2027.intro.lines.8.rec": "Non al chiuso. Ron ha controllato.",
+ "events.bonfire_2027.outro.heading": "RICORDATE, RICORDATE",
+ "events.bonfire_2027.outro.lines.1.rec": "Tutti e sette fatti e il fantoccio è finito. Ron ha trovato la chiave del tetto. Tutti su!",
+ "events.bonfire_2027.outro.lines.2.you": "Oooh!",
+ "events.bonfire_2027.outro.lines.3.rec": "Buona notte di Guy Fawkes! Ci rivediamo l'anno prossimo. Se i servizi generali ce lo permettono."
 }

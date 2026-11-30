@@ -1,5 +1,5 @@
 {
- "_contentVersion": 24,
+ "_contentVersion": 25,
  "ranks.1.title": "Stagiaire de troisième",
  "ranks.1.flavour": "Une chaise empruntée et un badge.",
  "ranks.2.title": "Porteur de thé",
@@ -1393,5 +1393,9 @@
  "events.bonfire_2027.intro.lines.5.you": "Et si je rate un jour ?",
  "events.bonfire_2027.intro.lines.6.rec": "Il se verrouille, mais tu peux le rouvrir. Finis les sept et la Fusée d'or est à toi.",
  "events.bonfire_2027.intro.lines.7.you": "Elle décolle ?",
- "events.bonfire_2027.intro.lines.8.rec": "Pas à l'intérieur. Ron a vérifié."
+ "events.bonfire_2027.intro.lines.8.rec": "Pas à l'intérieur. Ron a vérifié.",
+ "events.bonfire_2027.outro.heading": "SOUVENEZ-VOUS",
+ "events.bonfire_2027.outro.lines.1.rec": "Les sept sont faits et l'effigie est finie. Ron a trouvé la clé du toit. Tout le monde en haut !",
+ "events.bonfire_2027.outro.lines.2.you": "Ooooh !",
+ "events.bonfire_2027.outro.lines.3.rec": "Joyeuse Guy Fawkes ! À l'année prochaine. Si les services généraux sont d'accord."
 }
