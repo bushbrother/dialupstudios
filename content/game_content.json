@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "contentVersion": 23,
+  "contentVersion": 24,
   "gameTitle": "Out of Office",
   "company": "Synergex plc",
   "economy": {
@@ -5482,12 +5482,12 @@
     {
       "id": "bonfire_2027",
       "title": "Bonfire Night Bash",
-      "description": "Seven days of sparklers, Guys and fireworks, one a day: miss one and it locks. Office Kudos x1.5 for a fortnight.",
+      "description": "Seven days of sparklers, Guys and fireworks, one a day: miss one and it locks. Double Office Kudos all week.",
       "startUtc": "2027-11-01T00:00:00Z",
-      "endUtc": "2027-11-15T00:00:00Z",
+      "endUtc": "2027-11-09T00:00:00Z",
       "bannerColor": "#FF7A1A",
       "cashMult": 1.0,
-      "kudosMult": 1.5,
+      "kudosMult": 2.0,
       "speedMult": 1.0,
       "bonusTasks": [
         {
@@ -5600,7 +5600,7 @@
         "lines": [
           {
             "who": "rec",
-            "text": "Remember, remember... it's Bonfire Night! Office Kudos x1.5 for a fortnight."
+            "text": "Remember, remember... it's Bonfire Night! Double Office Kudos all week."
           },
           {
             "who": "you",
