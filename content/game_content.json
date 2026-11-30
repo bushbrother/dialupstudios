@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 2,
-  "contentVersion": 18,
+  "schemaVersion": 3,
+  "contentVersion": 20,
   "gameTitle": "Out of Office",
   "company": "Synergex plc",
   "economy": {
@@ -4865,7 +4865,7 @@
     {
       "id": "xmas_2026",
       "title": "Office Christmas Party",
-      "description": "Tinsel on every monitor and Synbux x1.5 all December. Twelve days of tasks, one a day, across three party jobs: miss one and it locks.",
+      "description": "Tinsel on every monitor all December. Twelve days of tasks, one a day, across three party jobs: miss one and it locks.",
       "startUtc": "2026-12-01T00:00:00Z",
       "endUtc": "2027-01-02T00:00:00Z",
       "bannerColor": "#C8102E",
@@ -5193,10 +5193,10 @@
         },
         {
           "title": "Under the Desks",
-          "description": "Hide 1,500 eggs.",
-          "goal": "CYCLES",
-          "taskId": "ev_eggs",
-          "target": 1500,
+          "description": "Find 3 eggs hidden around the building.",
+          "goal": "FIND",
+          "taskId": "",
+          "target": 3,
           "rewardGems": 4
         },
         {
@@ -5209,10 +5209,10 @@
         },
         {
           "title": "Chocolate Rush",
-          "description": "Tap the Easter jobs 100 times to hurry them along.",
-          "goal": "TAPS",
+          "description": "Find 4 eggs hidden around the building.",
+          "goal": "FIND",
           "taskId": "",
-          "target": 100,
+          "target": 4,
           "rewardGems": 5
         },
         {
@@ -5225,10 +5225,10 @@
         },
         {
           "title": "Lost Eggs Report",
-          "description": "Run the Egg Hunt 300 times. Check behind the radiators.",
-          "goal": "CYCLES",
-          "taskId": "ev_hunt",
-          "target": 300,
+          "description": "Find 5 eggs hidden around the building. Check behind the radiators.",
+          "goal": "FIND",
+          "taskId": "",
+          "target": 5,
           "rewardGems": 6
         },
         {
