@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "contentVersion": 22,
+  "contentVersion": 23,
   "gameTitle": "Out of Office",
   "company": "Synergex plc",
   "economy": {
@@ -5482,12 +5482,12 @@
     {
       "id": "bonfire_2027",
       "title": "Bonfire Night Bash",
-      "description": "Remember, remember... double Office Kudos all week!",
+      "description": "Seven days of sparklers, Guys and fireworks, one a day: miss one and it locks. Office Kudos x1.5 for a fortnight.",
       "startUtc": "2027-11-01T00:00:00Z",
-      "endUtc": "2027-11-09T00:00:00Z",
+      "endUtc": "2027-11-15T00:00:00Z",
       "bannerColor": "#FF7A1A",
       "cashMult": 1.0,
-      "kudosMult": 2.0,
+      "kudosMult": 1.5,
       "speedMult": 1.0,
       "bonusTasks": [
         {
@@ -5512,12 +5512,87 @@
           "baseKudos": 12,
           "baseCost": 6,
           "costGrowth": 1.15,
-          "icon": "guy"
+          "icon": "guy",
+          "unlockStage": 2
+        },
+        {
+          "id": "ev_fireworks_27",
+          "name": "Set Off the Fireworks",
+          "flavour": "On the roof. Supervised.",
+          "unlockRank": 1,
+          "baseDurationSec": 300,
+          "baseCash": 40,
+          "baseKudos": 30,
+          "baseCost": 10,
+          "costGrowth": 1.15,
+          "icon": "party",
+          "unlockStage": 4
         }
       ],
-      "goalCycles": 400,
-      "goalRewardGems": 40,
+      "stages": [
+        {
+          "title": "Gloves On",
+          "description": "Hire the sparkler handlers and get them to level 10.",
+          "goal": "LEVEL",
+          "taskId": "ev_sparklers_27",
+          "target": 10,
+          "rewardGems": 3
+        },
+        {
+          "title": "Sparkle Time",
+          "description": "Hand out 1,500 sparklers.",
+          "goal": "CYCLES",
+          "taskId": "ev_sparklers_27",
+          "target": 1500,
+          "rewardGems": 4
+        },
+        {
+          "title": "Penny for the Guy",
+          "description": "Build the Guy has turned up: get it to level 10.",
+          "goal": "LEVEL",
+          "taskId": "ev_guy_27",
+          "target": 10,
+          "rewardGems": 4
+        },
+        {
+          "title": "Ooh, Aah",
+          "description": "Tap the bonfire jobs 100 times to hurry them along.",
+          "goal": "TAPS",
+          "taskId": "",
+          "target": 100,
+          "rewardGems": 5
+        },
+        {
+          "title": "Safety Briefing",
+          "description": "Set Off the Fireworks has turned up: get it to level 10.",
+          "goal": "LEVEL",
+          "taskId": "ev_fireworks_27",
+          "target": 10,
+          "rewardGems": 5
+        },
+        {
+          "title": "Stuffed",
+          "description": "Build the Guy 300 times. Lost property's run out of suits.",
+          "goal": "CYCLES",
+          "taskId": "ev_guy_27",
+          "target": 300,
+          "rewardGems": 6
+        },
+        {
+          "title": "Remember, Remember",
+          "description": "Set off 150 rounds of fireworks.",
+          "goal": "CYCLES",
+          "taskId": "ev_fireworks_27",
+          "target": 150,
+          "rewardGems": 8
+        }
+      ],
+      "stagesStartUtc": "2027-11-01T00:00:00Z",
+      "reopenCostGems": 5,
+      "finalRewardGems": 15,
+      "trophyName": "Golden Rocket",
       "pricedInPayMinutes": true,
+      "trophyIcon": "rocket",
       "intro": {
         "heading": "BONFIRE NIGHT BASH",
         "beckon": "Remember, remember!",
@@ -5525,7 +5600,7 @@
         "lines": [
           {
             "who": "rec",
-            "text": "Remember, remember... it's Bonfire Night week! Double Office Kudos until the 8th."
+            "text": "Remember, remember... it's Bonfire Night! Office Kudos x1.5 for a fortnight."
           },
           {
             "who": "you",
@@ -5537,15 +5612,23 @@
           },
           {
             "who": "rec",
-            "text": "Hand out sparklers and build the Guy: do 400 of the bonfire jobs before the week's out."
+            "text": "A job a day for seven days: sparklers first, then building the Guy, then the fireworks. On the roof. Supervised."
           },
           {
             "who": "you",
-            "text": "And then?"
+            "text": "And if I miss a day?"
           },
           {
             "who": "rec",
-            "text": "40 golden paperclips. Then fireworks from the roof, if Ron can find the key."
+            "text": "It locks, but you can reopen it. Finish all seven and the Golden Rocket is yours."
+          },
+          {
+            "who": "you",
+            "text": "Does it go off?"
+          },
+          {
+            "who": "rec",
+            "text": "Not indoors. Ron's checked."
           }
         ]
       }
