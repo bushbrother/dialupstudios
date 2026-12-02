@@ -1,8 +1,9 @@
 {
   "schemaVersion": 3,
-  "contentVersion": 25,
+  "contentVersion": 26,
   "gameTitle": "Out of Office",
   "company": "Synergex plc",
+  "betaTestersBeforeUtc": "2026-11-27T15:50:00Z",
   "economy": {
     "baseOfflineCapHours": 3,
     "maxOfflineCapHours": 24,
