@@ -1,9 +1,51 @@
 {
   "schemaVersion": 3,
-  "contentVersion": 26,
+  "contentVersion": 27,
   "gameTitle": "Out of Office",
   "company": "Synergex plc",
   "betaTestersBeforeUtc": "2026-11-27T15:50:00Z",
+  "whatsNew": [
+    {
+      "version": "0.1.257",
+      "date": "2026-12-01",
+      "items": [
+        "The staff washroom: change your look from floor 5",
+        "The Dressing-Up Box: limited-time outfits during events",
+        "Visual tweaks and bug fixes"
+      ]
+    },
+    {
+      "version": "0.1.205",
+      "date": "2026-11-27",
+      "items": [
+        "Visual tweaks and bug fixes"
+      ]
+    },
+    {
+      "version": "0.1.199",
+      "date": "2026-11-27",
+      "launch": true,
+      "note": "Built with the help of our closed testers, 10–27 November 2026. Thank you!",
+      "items": [
+        "Now in French, German, Spanish, Italian and Greek",
+        "Office overload: tap a job like mad for faster Synbux and total chaos",
+        "Sunrise, sunset and the night shift: desk lamps, rainy nights and the cleaners",
+        "Rat catcher: Stan the janitor has a secret job for you",
+        "A trophy cabinet in the foyer, and the game now opens there",
+        "Lost property: help Maxine find someone's things every week",
+        "Trophy cabinet: see what's still to win, with hints",
+        "Photocopier jams: fix them fast for a speed boost",
+        "Spot the slacker: your manager needs a hand",
+        "Fire drills: get the whole floor out against the clock",
+        "Play Games achievements and leaderboards, on the foyer noticeboard",
+        "A new kind of event day: find things hidden around the building",
+        "Seasonal events, starting with Christmas at Synergex",
+        "A weekly bonus for attendance streaks",
+        "Google Play Games sign-in and cloud saves",
+        "Meet Stan the janitor, by the door"
+      ]
+    }
+  ],
   "economy": {
     "baseOfflineCapHours": 3,
     "maxOfflineCapHours": 24,
