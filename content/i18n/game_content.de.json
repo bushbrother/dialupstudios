@@ -1,5 +1,5 @@
 {
- "_contentVersion": 27,
+ "_contentVersion": 28,
  "ranks.1.title": "Schulpraktikant",
  "ranks.1.flavour": "Ein geliehener Stuhl und ein Ausweisband.",
  "ranks.2.title": "Teebote",
@@ -1412,5 +1412,7 @@
  "whatsNew.0.1.199.items.13": "Saisonale Events, angefangen mit Weihnachten bei Synergex",
  "whatsNew.0.1.199.items.14": "Ein Wochenbonus für Anwesenheitsserien",
  "whatsNew.0.1.199.items.15": "Anmeldung bei Google Play Spiele und Cloud-Speicherstände",
- "whatsNew.0.1.199.items.16": "Lerne Stan kennen, den Hausmeister an der Tür"
+ "whatsNew.0.1.199.items.16": "Lerne Stan kennen, den Hausmeister an der Tür",
+ "whatsNew.0.1.267.items.1": "Stans Neuigkeiten verlinken jetzt auf alle bisherigen Updates",
+ "whatsNew.0.1.267.items.2": "Optische Verbesserungen und Fehlerbehebungen"
 }

@@ -1,10 +1,18 @@
 {
   "schemaVersion": 3,
-  "contentVersion": 27,
+  "contentVersion": 28,
   "gameTitle": "Out of Office",
   "company": "Synergex plc",
   "betaTestersBeforeUtc": "2026-11-27T15:50:00Z",
   "whatsNew": [
+    {
+      "version": "0.1.267",
+      "date": "2026-12-04",
+      "items": [
+        "Stan's What's new now links to the full update history",
+        "Visual tweaks and bug fixes"
+      ]
+    },
     {
       "version": "0.1.257",
       "date": "2026-12-01",

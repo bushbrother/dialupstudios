@@ -1,5 +1,5 @@
 {
- "_contentVersion": 27,
+ "_contentVersion": 28,
  "ranks.1.title": "Stagiaire de troisième",
  "ranks.1.flavour": "Une chaise empruntée et un badge.",
  "ranks.2.title": "Porteur de thé",
@@ -1418,5 +1418,7 @@
  "whatsNew.0.1.199.items.13": "Des événements saisonniers, à commencer par Noël chez Synergex",
  "whatsNew.0.1.199.items.14": "Un bonus hebdomadaire pour les séries d'assiduité",
  "whatsNew.0.1.199.items.15": "Connexion Google Play Jeux et sauvegardes dans le cloud",
- "whatsNew.0.1.199.items.16": "Voici Stan, l'agent d'entretien, près de la porte"
+ "whatsNew.0.1.199.items.16": "Voici Stan, l'agent d'entretien, près de la porte",
+ "whatsNew.0.1.267.items.1": "Les nouveautés de Stan renvoient maintenant à l'historique complet des mises à jour",
+ "whatsNew.0.1.267.items.2": "Retouches visuelles et corrections de bugs"
 }

@@ -1,5 +1,5 @@
 {
- "_contentVersion": 27,
+ "_contentVersion": 28,
  "ranks.1.title": "Chaval de prácticas",
  "ranks.1.flavour": "Una silla prestada y una acreditación.",
  "ranks.2.title": "Recadero del té",
@@ -1419,5 +1419,7 @@
  "whatsNew.0.1.199.items.13": "Eventos de temporada, empezando por la Navidad en Synergex",
  "whatsNew.0.1.199.items.14": "Un bonus semanal por las rachas de asistencia",
  "whatsNew.0.1.199.items.15": "Inicio de sesión en Google Play Juegos y partidas en la nube",
- "whatsNew.0.1.199.items.16": "Te presentamos a Stan, el conserje, junto a la puerta"
+ "whatsNew.0.1.199.items.16": "Te presentamos a Stan, el conserje, junto a la puerta",
+ "whatsNew.0.1.267.items.1": "Las novedades de Stan ahora enlazan con el historial completo de actualizaciones",
+ "whatsNew.0.1.267.items.2": "Retoques visuales y corrección de errores"
 }

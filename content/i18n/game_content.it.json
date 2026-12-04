@@ -1,5 +1,5 @@
 {
- "_contentVersion": 27,
+ "_contentVersion": 28,
  "ranks.1.title": "Ragazzo in stage",
  "ranks.1.flavour": "Una sedia in prestito e un badge.",
  "ranks.2.title": "Portatore di tè",
@@ -1418,5 +1418,7 @@
  "whatsNew.0.1.199.items.13": "Eventi stagionali, a cominciare dal Natale in Synergex",
  "whatsNew.0.1.199.items.14": "Un bonus settimanale per le serie di presenze",
  "whatsNew.0.1.199.items.15": "Accesso a Google Play Giochi e salvataggi nel cloud",
- "whatsNew.0.1.199.items.16": "Ecco Stan, il custode, vicino alla porta"
+ "whatsNew.0.1.199.items.16": "Ecco Stan, il custode, vicino alla porta",
+ "whatsNew.0.1.267.items.1": "Le novità di Stan ora rimandano alla cronologia completa degli aggiornamenti",
+ "whatsNew.0.1.267.items.2": "Ritocchi grafici e correzioni di bug"
 }
