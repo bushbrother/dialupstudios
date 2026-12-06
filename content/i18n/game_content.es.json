@@ -1,5 +1,5 @@
 {
- "_contentVersion": 29,
+ "_contentVersion": 30,
  "ranks.1.title": "Chaval de prácticas",
  "ranks.1.flavour": "Una silla prestada y una acreditación.",
  "ranks.2.title": "Recadero del té",
@@ -1421,5 +1421,10 @@
  "whatsNew.0.1.199.items.15": "Inicio de sesión en Google Play Juegos y partidas en la nube",
  "whatsNew.0.1.199.items.16": "Te presentamos a Stan, el conserje, junto a la puerta",
  "whatsNew.0.1.267.items.1": "Las novedades de Stan ahora enlazan con el historial completo de actualizaciones",
- "whatsNew.0.1.267.items.2": "Retoques visuales y corrección de errores"
+ "whatsNew.0.1.267.items.2": "Retoques visuales y corrección de errores",
+ "whatsNew.0.1.289.items.1": "Tazas sucias: lleva 10 a la cesta de fregar y gana clips dorados y Kudos de oficina",
+ "whatsNew.0.1.289.items.2": "Metas semanales: tres metas nuevas en la pizarra del vestíbulo cada lunes",
+ "whatsNew.0.1.289.items.3": "Tiempo fuera en la ventana Carrera: cuánto trabaja tu equipo mientras no estás",
+ "whatsNew.0.1.289.items.4": "Dos logros nuevos y la clasificación Campeón del fregado",
+ "whatsNew.0.1.289.items.5": "Retoques visuales y corrección de errores"
 }

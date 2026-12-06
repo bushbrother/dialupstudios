@@ -1,5 +1,5 @@
 {
- "_contentVersion": 29,
+ "_contentVersion": 30,
  "ranks.1.title": "Schulpraktikant",
  "ranks.1.flavour": "Ein geliehener Stuhl und ein Ausweisband.",
  "ranks.2.title": "Teebote",
@@ -1414,5 +1414,10 @@
  "whatsNew.0.1.199.items.15": "Anmeldung bei Google Play Spiele und Cloud-Speicherstände",
  "whatsNew.0.1.199.items.16": "Lerne Stan kennen, den Hausmeister an der Tür",
  "whatsNew.0.1.267.items.1": "Stans Neuigkeiten verlinken jetzt auf alle bisherigen Updates",
- "whatsNew.0.1.267.items.2": "Optische Verbesserungen und Fehlerbehebungen"
+ "whatsNew.0.1.267.items.2": "Optische Verbesserungen und Fehlerbehebungen",
+ "whatsNew.0.1.289.items.1": "Dreckige Tassen: Bring 10 zum Abwaschkorb zurück für goldene Büroklammern und Büro-Kudos",
+ "whatsNew.0.1.289.items.2": "Wochenziele: jeden Montag drei neue Ziele auf dem Whiteboard im Foyer",
+ "whatsNew.0.1.289.items.3": "Abwesenheit im Karriere-Fenster: wie lange dein Team arbeitet, während du weg bist",
+ "whatsNew.0.1.289.items.4": "Zwei neue Erfolge und die Bestenliste Abwaschmeister",
+ "whatsNew.0.1.289.items.5": "Optische Verbesserungen und Fehlerbehebungen"
 }
