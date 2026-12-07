@@ -1,4 +1,4 @@
 {
  "_about": "Wording fixes for the app's own text, without an app update. See README: Remote wording fixes. Each entry: the string's name, \"was\" (its English in the app today, exactly) and the new text per language (en, fr, de, es, it, el). A language left out keeps its translation. Plurals give each as {\"one\": ..., \"other\": ...}. Bump contentVersion, then publish_content.py stamps and publishes this.",
- "_contentVersion": 32
+ "_contentVersion": 33
 }

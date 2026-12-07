@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "contentVersion": 32,
+  "contentVersion": 33,
   "gameTitle": "Out of Office",
   "company": "Synergex plc",
   "betaTestersBeforeUtc": "2026-11-27T15:50:00Z",
@@ -6347,7 +6347,10 @@
               "Mr Pratt will sit at the desk. Miss Hale will sit on the box the desk came in, until we can afford a second desk.",
               "Our business is synergy. I shall explain what that means once I have worked it out."
             ],
-            "sign": "Sir R. Synergex"
+            "sign": "Sir R. Synergex",
+            "picture": "opening_day",
+            "pictureTitle": "Opening day, 1926",
+            "caption": "Sir Reginald cuts the ribbon. Mr Pratt and Miss Hale (holding the box the desk came in) look on."
           },
           {
             "id": "the_owl",
@@ -6362,7 +6365,10 @@
               "Nobody admits to bringing it in. It was not there on Friday.",
               "It is facing my desk. I would like to request a different desk, or a different owl."
             ],
-            "sign": "G. Pratt"
+            "sign": "G. Pratt",
+            "picture": "the_owl",
+            "pictureTitle": "The owl, 1927",
+            "caption": "The owl, on top of the filing cabinet. Mr Pratt, at his desk, trying not to look."
           },
           {
             "id": "the_crash",
@@ -6416,7 +6422,10 @@
               "All string is to be saved, wound into a ball and handed in on Fridays.",
               "The string ball is now the size of a football. Please stop kicking it down the corridor."
             ],
-            "sign": "M. Thwaite (Mrs)"
+            "sign": "M. Thwaite (Mrs)",
+            "picture": "saving_string",
+            "pictureTitle": "The string ball, 1940",
+            "caption": "The string ball, a year in. Mrs Thwaite would like it to stop being kicked."
           },
           {
             "id": "blackout",
@@ -6458,7 +6467,10 @@
               "The war is over and the office is celebrating! There will be a party on Friday, with a cake made with real eggs.",
               "Two real eggs.",
               "Mrs Thwaite would like her string back now, please."
-            ]
+            ],
+            "picture": "peace",
+            "pictureTitle": "Peace at last, 1945",
+            "caption": "The VE Day party. The cake had two real eggs in it."
           }
         ]
       },
@@ -6513,7 +6525,10 @@
               "To mark the Coronation, a television set will be placed in the boardroom on Tuesday.",
               "Staff may watch for fifteen minutes each, in alphabetical order. Mr Abbott, you are first. Mr Young, we shall let you know."
             ],
-            "sign": "Sir R. Synergex"
+            "sign": "Sir R. Synergex",
+            "picture": "coronation",
+            "pictureTitle": "The Coronation, 1953",
+            "caption": "The whole office round the boardroom telly. Mr Young, at the back, can't see a thing."
           },
           {
             "id": "ethel_retires",
@@ -6525,7 +6540,10 @@
             "lines": [
               "After twenty-nine years, Ethel the tea lady is retiring. In that time she has poured about 1.4 million cups of tea.",
               "She says the secret is to warm the pot, and never let Mr Pratt near it."
-            ]
+            ],
+            "picture": "ethel_retires",
+            "pictureTitle": "Ta-ra, Ethel, 1955",
+            "caption": "Ethel's last trolley, to a round of applause."
           }
         ]
       },
@@ -6566,7 +6584,10 @@
               "At 10.42 the typewriter on desk 14 began to smoke.",
               "Cause: typing too fast. Miss Okafor was doing 140 words a minute.",
               "She has been asked to slow down to a safe 90. She says she will try."
-            ]
+            ],
+            "picture": "typewriter_fire",
+            "pictureTitle": "The typing pool, 1961",
+            "caption": "Miss Delaney's girls at work. Desk 14 is on fire again."
           },
           {
             "id": "carbon_paper",
@@ -6592,7 +6613,10 @@
             "lines": [
               "It arrived on Monday. It is the size of a wardrobe and comes with its own man.",
               "It can copy a page in under a minute. Please queue in an orderly fashion and do not ask it to do two."
-            ]
+            ],
+            "picture": "photocopier_arrives",
+            "pictureTitle": "The photocopier, 1965",
+            "caption": "The new photocopier and its man. The queue starts here."
           }
         ]
       },
@@ -6617,7 +6641,10 @@
             "lines": [
               "What a night! Thanks to everyone who came, and to everyone who left early, especially the man from Accounts who left by the window. Ground floor, luckily.",
               "Lost property: one sequinned waistcoat, one false moustache and the office Christmas tree."
-            ]
+            ],
+            "picture": "party_1966",
+            "pictureTitle": "The Christmas party, 1966",
+            "caption": "The conga, the tree, and the man from Accounts leaving by the window."
           },
           {
             "id": "sideburns",
@@ -6644,7 +6671,10 @@
               "The new orange wallpaper in the boardroom has been up for a week.",
               "Three directors have complained of headaches, and one says it's too much orange for a Tuesday.",
               "We have ordered a brown one. It's very modern."
-            ]
+            ],
+            "picture": "orange_wallpaper",
+            "pictureTitle": "The boardroom, 1973",
+            "caption": "The Board, a week into the orange wallpaper."
           },
           {
             "id": "the_sandwich",
@@ -6683,7 +6713,10 @@
               "Synergex's first computer arrived on Friday. It fills a whole room, which used to be the post room.",
               "The post room is now in the corridor.",
               "The computer can do in seconds sums that would take a clerk a week. It has already worked out we spend too much on biscuits."
-            ]
+            ],
+            "picture": "computer_arrives",
+            "pictureTitle": "The computer, 1979",
+            "caption": "The new computer, filling what used to be the post room. Mr Okafor is in the doorway, with his trolley."
           },
           {
             "id": "post_room",
@@ -6711,7 +6744,10 @@
               "The computer stopped working at 9.15 on Tuesday.",
               "After two days of tests we found the problem: a cup of tea on top of it, put there to keep warm.",
               "The computer does not need keeping warm. Neither does your tea, on top of the computer."
-            ]
+            ],
+            "picture": "computer_down",
+            "pictureTitle": "The cup of tea, 1982",
+            "caption": "The problem, found. It had been there two days."
           },
           {
             "id": "space_blob",
@@ -6762,7 +6798,10 @@
             "lines": [
               "Everyone in the office now owns a Filofax. Nobody owns a pen that fits in it.",
               "Gary in Accounts has three: one for work, one for home, and one to keep track of the other two."
-            ]
+            ],
+            "picture": "filofax",
+            "pictureTitle": "Gary's Filofaxes, 1988",
+            "caption": "Gary in Accounts with all three of them."
           },
           {
             "id": "mobile_phone",
@@ -6789,7 +6828,10 @@
             "lines": [
               "Two members of the sales team got their shoulder pads stuck in the lift doors on Monday.",
               "Please turn sideways, or take the stairs."
-            ]
+            ],
+            "picture": "shoulder_pads",
+            "pictureTitle": "The lifts, 1993",
+            "caption": "Two of the sales team, stuck. Facilities suggest the stairs."
           }
         ]
       },
@@ -6843,7 +6885,10 @@
               "He has brought tinned peaches, a camping stove and 400 printouts of his own emails, in case the computers forget them.",
               "It is now 4 January. Everything is working. Gary will not come out.",
               "His grandfather, Mr G. Pratt, once complained about an owl. It runs in the family."
-            ]
+            ],
+            "picture": "the_bunker",
+            "pictureTitle": "The bunker, January 2000",
+            "caption": "Gary, day ten. Everything is working. He has been asked to come out."
           },
           {
             "id": "dot_com",
@@ -6857,7 +6902,10 @@
               "Synergex is going online! Our new website will sell office supplies to the whole world.",
               "We have a name, a logo and a sock puppet. We do not yet have any office supplies to sell."
             ],
-            "sign": "V. Crane"
+            "sign": "V. Crane",
+            "picture": "dot_com",
+            "pictureTitle": "Going online, 2000",
+            "caption": "The launch of synergex.com, and the sock puppet."
           }
         ]
       },
@@ -6884,7 +6932,10 @@
               "At 3.10pm the shredder on floor 10 ate Gary's tie.",
               "Gary is fine. The tie is confetti. So are three pages of the annual report, which Gary was holding at the time.",
               "Ties are to be tucked in near the shredder. Gary, this means you."
-            ]
+            ],
+            "picture": "the_shredder",
+            "pictureTitle": "The shredder, 2007",
+            "caption": "Gary, his tie, and the annual report, a moment too late."
           },
           {
             "id": "reply_all",
@@ -6911,7 +6962,10 @@
             "lines": [
               "Our 142nd awayday was held in a field near Swindon. Teams built a raft out of lanyards.",
               "The raft sank. Morale is high, according to the survey, which everyone filled in on the coach home."
-            ]
+            ],
+            "picture": "awayday",
+            "pictureTitle": "Awayday number 142, 2012",
+            "caption": "Team Synergy's lanyard raft, just before it sank."
           },
           {
             "id": "lanyards",
@@ -6962,7 +7016,10 @@
             "lines": [
               "The new breakout zone has forty beanbags.",
               "So far nobody has managed to get out of one in time for their next meeting. Please allow ten minutes."
-            ]
+            ],
+            "picture": "beanbags",
+            "pictureTitle": "The breakout zone, 2018",
+            "caption": "The new beanbags, on day one. Three of the team are still in them."
           },
           {
             "id": "synergy_workshop",
@@ -6975,7 +7032,10 @@
             "lines": [
               "Results: 312 sticky notes, nine parking lots and one new word, synergise-ability.",
               "Nobody knows what it means, but everyone agreed it was important."
-            ]
+            ],
+            "picture": "synergy_workshop",
+            "pictureTitle": "The synergy workshop, 2020",
+            "caption": "312 sticky notes and one new word."
           },
           {
             "id": "the_strategy",
