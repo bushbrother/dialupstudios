@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "contentVersion": 30,
+  "contentVersion": 31,
   "gameTitle": "Out of Office",
   "company": "Synergex plc",
   "betaTestersBeforeUtc": "2026-11-27T15:50:00Z",
@@ -4682,6 +4682,15 @@
     }
   ],
   "staffQuips": {
+    "ARCHIVE": [
+      "I've scanned this memo four times. It's about the photocopier.",
+      "Found a sandwich from 1974. Not scanning that.",
+      "Who's Gary, and why is he in every box?",
+      "The scanner's warm. It's the only warm thing down here.",
+      "Another box of carbon copies. Of carbon copies.",
+      "Somebody's filed a lunch order from 1958. Corned beef.",
+      "I think the founder's portrait just looked at me."
+    ],
     "ALL": [
       "Is it Friday yet?",
       "I've replied-all by mistake. Twice.",
@@ -6307,5 +6316,133 @@
         }
       ]
     }
-  ]
+  ],
+  "archive": {
+    "unlockFloor": 20,
+    "tapSeconds": 5,
+    "tapDailyMaxSec": 3600,
+    "trophyName": "Golden Filing Cabinet",
+    "decades": [
+      {
+        "id": "1926",
+        "years": "1926–1935",
+        "name": "The founding papers",
+        "blurb": "Sir Reginald's first ledger, a box of blank letterheads and a stuffed owl nobody can explain.",
+        "payHours": 4,
+        "scanHours": 24,
+        "coffeeGems": 15,
+        "cashBonus": 0.03,
+        "kudosBonus": 0.0,
+        "files": []
+      },
+      {
+        "id": "1936",
+        "years": "1936–1945",
+        "name": "Make do and mend",
+        "blurb": "Ration books for the tea trolley, blackout curtains and a memo about saving string.",
+        "payHours": 6,
+        "scanHours": 48,
+        "coffeeGems": 25,
+        "cashBonus": 0.0,
+        "kudosBonus": 0.03,
+        "files": []
+      },
+      {
+        "id": "1946",
+        "years": "1946–1955",
+        "name": "The tea trolley years",
+        "blurb": "Biscuit allowances, the first suggestion box and every suggestion ever put in it.",
+        "payHours": 9,
+        "scanHours": 72,
+        "coffeeGems": 35,
+        "cashBonus": 0.03,
+        "kudosBonus": 0.0,
+        "files": []
+      },
+      {
+        "id": "1956",
+        "years": "1956–1965",
+        "name": "The typing pool",
+        "blurb": "312 boxes of carbon copies, a typewriter ribbon and somebody's sandwich.",
+        "payHours": 12,
+        "scanHours": 96,
+        "coffeeGems": 45,
+        "cashBonus": 0.0,
+        "kudosBonus": 0.03,
+        "files": []
+      },
+      {
+        "id": "1966",
+        "years": "1966–1975",
+        "name": "Flares in the boardroom",
+        "blurb": "Party photos, orange wallpaper samples and the great sideburns ban of 1971.",
+        "payHours": 16,
+        "scanHours": 120,
+        "coffeeGems": 55,
+        "cashBonus": 0.03,
+        "kudosBonus": 0.0,
+        "files": []
+      },
+      {
+        "id": "1976",
+        "years": "1976–1985",
+        "name": "The computer arrives",
+        "blurb": "A computer the size of a room, its manual, and the complaints about where the room went.",
+        "payHours": 20,
+        "scanHours": 144,
+        "coffeeGems": 65,
+        "cashBonus": 0.0,
+        "kudosBonus": 0.03,
+        "files": []
+      },
+      {
+        "id": "1986",
+        "years": "1986–1995",
+        "name": "Fax and Filofax",
+        "blurb": "Shoulder pads, fax paper that's faded to nothing and a brick of a mobile phone.",
+        "payHours": 25,
+        "scanHours": 168,
+        "coffeeGems": 75,
+        "cashBonus": 0.03,
+        "kudosBonus": 0.0,
+        "files": []
+      },
+      {
+        "id": "1996",
+        "years": "1996–2005",
+        "name": "Y2K",
+        "blurb": "Dot-com plans, a bunker stocked for the millennium bug and Gary's emails, printed out.",
+        "payHours": 30,
+        "scanHours": 192,
+        "coffeeGems": 85,
+        "cashBonus": 0.0,
+        "kudosBonus": 0.03,
+        "files": []
+      },
+      {
+        "id": "2006",
+        "years": "2006–2015",
+        "name": "Reply all",
+        "blurb": "The reply-all storm of 2009, one hundred and forty-two awaydays and a lot of lanyards.",
+        "payHours": 36,
+        "scanHours": 240,
+        "coffeeGems": 95,
+        "cashBonus": 0.03,
+        "kudosBonus": 0.0,
+        "files": []
+      },
+      {
+        "id": "2016",
+        "years": "2016–2025",
+        "name": "Blue-sky thinking",
+        "blurb": "Synergy workshops, beanbags, hot desks and a strategy nobody has read to the end.",
+        "payHours": 48,
+        "scanHours": 336,
+        "coffeeGems": 105,
+        "cashBonus": 0.05,
+        "kudosBonus": 0.05,
+        "files": []
+      }
+    ]
+  }
 }
