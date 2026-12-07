@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "contentVersion": 31,
+  "contentVersion": 32,
   "gameTitle": "Out of Office",
   "company": "Synergex plc",
   "betaTestersBeforeUtc": "2026-11-27T15:50:00Z",
@@ -6333,7 +6333,65 @@
         "coffeeGems": 15,
         "cashBonus": 0.03,
         "kudosBonus": 0.0,
-        "files": []
+        "files": [
+          {
+            "id": "opening_day",
+            "kind": "memo",
+            "box": "1926/001",
+            "date": "3 May 1926",
+            "title": "Opening day",
+            "from": "Sir Reginald Synergex",
+            "to": "All staff (both of you)",
+            "lines": [
+              "Welcome to Synergex & Co. We are a company of great ambition and one desk.",
+              "Mr Pratt will sit at the desk. Miss Hale will sit on the box the desk came in, until we can afford a second desk.",
+              "Our business is synergy. I shall explain what that means once I have worked it out."
+            ],
+            "sign": "Sir R. Synergex"
+          },
+          {
+            "id": "the_owl",
+            "kind": "report",
+            "box": "1927/014",
+            "date": "11 November 1927",
+            "title": "The owl",
+            "from": "G. Pratt, Clerk",
+            "to": "Sir Reginald",
+            "lines": [
+              "Sir, there is a stuffed owl on top of the filing cabinet.",
+              "Nobody admits to bringing it in. It was not there on Friday.",
+              "It is facing my desk. I would like to request a different desk, or a different owl."
+            ],
+            "sign": "G. Pratt"
+          },
+          {
+            "id": "the_crash",
+            "kind": "memo",
+            "box": "1929/003",
+            "date": "30 October 1929",
+            "title": "The stock market",
+            "from": "Sir Reginald Synergex",
+            "to": "All staff",
+            "lines": [
+              "Some of you will have read about the stock market. Synergex & Co. is quite safe, as we have never had any money.",
+              "As a precaution, the biscuit tin will now be kept in my office."
+            ],
+            "sign": "Sir R. Synergex"
+          },
+          {
+            "id": "first_newsletter",
+            "kind": "newsletter",
+            "box": "1934/022",
+            "date": "Spring 1934",
+            "title": "Synergex News, issue 1",
+            "from": "The Social Committee",
+            "lines": [
+              "Welcome to our first newsletter! We now have eleven staff, a telephone and a second desk.",
+              "The telephone is for business only, or emergencies, or if it rings.",
+              "Congratulations to Mr Pratt on his engagement. Miss Hale has asked us to say it is not to her."
+            ]
+          }
+        ]
       },
       {
         "id": "1936",
@@ -6345,7 +6403,64 @@
         "coffeeGems": 25,
         "cashBonus": 0.0,
         "kudosBonus": 0.03,
-        "files": []
+        "files": [
+          {
+            "id": "saving_string",
+            "kind": "memo",
+            "box": "1939/041",
+            "date": "4 September 1939",
+            "title": "Saving string",
+            "from": "The Office Manager",
+            "to": "All staff",
+            "lines": [
+              "All string is to be saved, wound into a ball and handed in on Fridays.",
+              "The string ball is now the size of a football. Please stop kicking it down the corridor."
+            ],
+            "sign": "M. Thwaite (Mrs)"
+          },
+          {
+            "id": "blackout",
+            "kind": "report",
+            "box": "1940/007",
+            "date": "12 October 1940",
+            "title": "Blackout",
+            "from": "A. Bloom, Fire Watcher",
+            "to": "Sir Reginald",
+            "lines": [
+              "Light seen from a third-floor window at 11pm.",
+              "Investigated. It was Mr Pratt's desk lamp. He went home at five and left it on.",
+              "Lamp taken away. Mr Pratt now says he is afraid of the dark. He is forty-one."
+            ],
+            "sign": "A. Bloom"
+          },
+          {
+            "id": "tea_ration",
+            "kind": "memo",
+            "box": "1941/019",
+            "date": "2 June 1941",
+            "title": "Tea",
+            "from": "The Office Manager",
+            "to": "All staff",
+            "lines": [
+              "Each person may have one cup of tea a day. Tea leaves are to be used twice. Three times on a Monday.",
+              "Anyone found making tea from the leaves in the compost bucket will be spoken to. You know who you are, Mr Pratt."
+            ],
+            "sign": "M. Thwaite (Mrs)"
+          },
+          {
+            "id": "peace",
+            "kind": "newsletter",
+            "box": "1945/088",
+            "date": "May 1945",
+            "title": "Peace at last!",
+            "from": "The Social Committee",
+            "lines": [
+              "The war is over and the office is celebrating! There will be a party on Friday, with a cake made with real eggs.",
+              "Two real eggs.",
+              "Mrs Thwaite would like her string back now, please."
+            ]
+          }
+        ]
       },
       {
         "id": "1946",
@@ -6357,7 +6472,62 @@
         "coffeeGems": 35,
         "cashBonus": 0.03,
         "kudosBonus": 0.0,
-        "files": []
+        "files": [
+          {
+            "id": "suggestion_box",
+            "kind": "report",
+            "box": "1948/030",
+            "date": "1 March 1948",
+            "title": "The suggestion box",
+            "from": "The Suggestions Committee",
+            "to": "Sir Reginald",
+            "lines": [
+              "The suggestion box has been up for a month. We have had 214 suggestions.",
+              "212 are about the biscuits. One asks for a bigger suggestion box. One is a drawing of you, sir, which we have not included."
+            ]
+          },
+          {
+            "id": "tea_trolley",
+            "kind": "memo",
+            "box": "1951/112",
+            "date": "14 March 1951",
+            "title": "The tea trolley",
+            "from": "The Office Manager",
+            "to": "All staff",
+            "lines": [
+              "It has come to my attention that certain members of the typing pool are taking THREE biscuits from the trolley.",
+              "The allowance is two biscuits per person per trolley. Custard creams count as one biscuit, not half a biscuit, however they are eaten.",
+              "Anyone found with a biscuit tin in their desk will be spoken to."
+            ],
+            "sign": "R. Pemberton (Mr)"
+          },
+          {
+            "id": "coronation",
+            "kind": "memo",
+            "box": "1953/061",
+            "date": "29 May 1953",
+            "title": "The Coronation",
+            "from": "Sir Reginald Synergex",
+            "to": "All staff",
+            "lines": [
+              "To mark the Coronation, a television set will be placed in the boardroom on Tuesday.",
+              "Staff may watch for fifteen minutes each, in alphabetical order. Mr Abbott, you are first. Mr Young, we shall let you know."
+            ],
+            "sign": "Sir R. Synergex"
+          },
+          {
+            "id": "ethel_retires",
+            "kind": "newsletter",
+            "box": "1955/140",
+            "date": "Summer 1955",
+            "title": "Ethel hangs up her trolley",
+            "from": "The Social Committee",
+            "lines": [
+              "After twenty-nine years, Ethel the tea lady is retiring. In that time she has poured about 1.4 million cups of tea.",
+              "She says the secret is to warm the pot, and never let Mr Pratt near it."
+            ]
+          }
+        ]
       },
       {
         "id": "1956",
@@ -6369,7 +6539,62 @@
         "coffeeGems": 45,
         "cashBonus": 0.0,
         "kudosBonus": 0.03,
-        "files": []
+        "files": [
+          {
+            "id": "lunch_orders",
+            "kind": "memo",
+            "box": "1958/204",
+            "date": "7 April 1958",
+            "title": "Lunch orders",
+            "from": "Typing Pool Supervisor",
+            "to": "All staff",
+            "lines": [
+              "From Monday, lunch orders must be typed in triplicate, like everything else.",
+              "The top copy goes to the canteen, the second to Accounts, and the third to the archive, where it will stay for ever."
+            ],
+            "sign": "B. Delaney (Miss)"
+          },
+          {
+            "id": "typewriter_fire",
+            "kind": "report",
+            "box": "1961/033",
+            "date": "19 January 1961",
+            "title": "Typewriter fire",
+            "from": "Typing Pool",
+            "to": "Facilities",
+            "lines": [
+              "At 10.42 the typewriter on desk 14 began to smoke.",
+              "Cause: typing too fast. Miss Okafor was doing 140 words a minute.",
+              "She has been asked to slow down to a safe 90. She says she will try."
+            ]
+          },
+          {
+            "id": "carbon_paper",
+            "kind": "memo",
+            "box": "1963/118",
+            "date": "5 August 1963",
+            "title": "Carbon paper",
+            "from": "Stationery Store",
+            "to": "All staff",
+            "lines": [
+              "Carbon paper is to be used on both sides, then turned upside down and used again.",
+              "Please do not take carbon paper home. We know it is you, because your hands are blue."
+            ],
+            "sign": "B. Fisk, Keeper of the Cupboard"
+          },
+          {
+            "id": "photocopier_arrives",
+            "kind": "newsletter",
+            "box": "1965/009",
+            "date": "Autumn 1965",
+            "title": "The photocopier is here",
+            "from": "The Social Committee",
+            "lines": [
+              "It arrived on Monday. It is the size of a wardrobe and comes with its own man.",
+              "It can copy a page in under a minute. Please queue in an orderly fashion and do not ask it to do two."
+            ]
+          }
+        ]
       },
       {
         "id": "1966",
@@ -6381,7 +6606,60 @@
         "coffeeGems": 55,
         "cashBonus": 0.03,
         "kudosBonus": 0.0,
-        "files": []
+        "files": [
+          {
+            "id": "party_1966",
+            "kind": "newsletter",
+            "box": "1966/250",
+            "date": "January 1967",
+            "title": "The Christmas party",
+            "from": "The Social Committee",
+            "lines": [
+              "What a night! Thanks to everyone who came, and to everyone who left early, especially the man from Accounts who left by the window. Ground floor, luckily.",
+              "Lost property: one sequinned waistcoat, one false moustache and the office Christmas tree."
+            ]
+          },
+          {
+            "id": "sideburns",
+            "kind": "memo",
+            "box": "1971/066",
+            "date": "2 February 1971",
+            "title": "Sideburns",
+            "from": "Personnel Department",
+            "to": "All male staff",
+            "lines": [
+              "Sideburns may be no longer than the bottom of the ear.",
+              "Staff are reminded that the ear is the bit on the side of the head. Mr Dobbs, that includes yours."
+            ]
+          },
+          {
+            "id": "orange_wallpaper",
+            "kind": "report",
+            "box": "1973/012",
+            "date": "16 May 1973",
+            "title": "The boardroom wallpaper",
+            "from": "Facilities",
+            "to": "The Board",
+            "lines": [
+              "The new orange wallpaper in the boardroom has been up for a week.",
+              "Three directors have complained of headaches, and one says it's too much orange for a Tuesday.",
+              "We have ordered a brown one. It's very modern."
+            ]
+          },
+          {
+            "id": "the_sandwich",
+            "kind": "memo",
+            "box": "1974/301",
+            "date": "9 September 1974",
+            "title": "The sandwich",
+            "from": "The Office Manager",
+            "to": "Floor 6",
+            "lines": [
+              "A sandwich has been found behind the filing cabinets. It appears to be egg.",
+              "If it is yours, please collect it before it collects itself."
+            ]
+          }
+        ]
       },
       {
         "id": "1976",
@@ -6393,7 +6671,62 @@
         "coffeeGems": 65,
         "cashBonus": 0.0,
         "kudosBonus": 0.03,
-        "files": []
+        "files": [
+          {
+            "id": "computer_arrives",
+            "kind": "newsletter",
+            "box": "1979/001",
+            "date": "March 1979",
+            "title": "The computer is here!",
+            "from": "The Social Committee",
+            "lines": [
+              "Synergex's first computer arrived on Friday. It fills a whole room, which used to be the post room.",
+              "The post room is now in the corridor.",
+              "The computer can do in seconds sums that would take a clerk a week. It has already worked out we spend too much on biscuits."
+            ]
+          },
+          {
+            "id": "post_room",
+            "kind": "memo",
+            "box": "1979/002",
+            "date": "12 March 1979",
+            "title": "Where the post room went",
+            "from": "Post Room Supervisor",
+            "to": "Whoever is in charge of the computer",
+            "lines": [
+              "I would like my room back.",
+              "My sorting table is in the gents. My trolley is in a lift. One of the computer men keeps asking me to log on. I don't know what that means and I don't like his tone."
+            ],
+            "sign": "S. Okafor"
+          },
+          {
+            "id": "computer_down",
+            "kind": "report",
+            "box": "1982/047",
+            "date": "3 November 1982",
+            "title": "The computer is down",
+            "from": "Computer Department",
+            "to": "All staff",
+            "lines": [
+              "The computer stopped working at 9.15 on Tuesday.",
+              "After two days of tests we found the problem: a cup of tea on top of it, put there to keep warm.",
+              "The computer does not need keeping warm. Neither does your tea, on top of the computer."
+            ]
+          },
+          {
+            "id": "space_blob",
+            "kind": "memo",
+            "box": "1984/090",
+            "date": "21 June 1984",
+            "title": "Games",
+            "from": "Personnel",
+            "to": "All staff",
+            "lines": [
+              "It has come to our attention that someone has put a game called SPACE BLOB on the computer.",
+              "The computer is not for games. The high score belongs to someone called GARY. Please come and see us, Gary."
+            ]
+          }
+        ]
       },
       {
         "id": "1986",
@@ -6405,7 +6738,60 @@
         "coffeeGems": 75,
         "cashBonus": 0.03,
         "kudosBonus": 0.0,
-        "files": []
+        "files": [
+          {
+            "id": "fax_machine",
+            "kind": "memo",
+            "box": "1987/015",
+            "date": "6 April 1987",
+            "title": "The fax machine",
+            "from": "Admin Office",
+            "to": "All staff",
+            "lines": [
+              "We now have a fax machine. It can send a letter to Tokyo in two minutes.",
+              "Please stop faxing the canteen menu to Tokyo. They have asked us to stop."
+            ]
+          },
+          {
+            "id": "filofax",
+            "kind": "newsletter",
+            "box": "1988/077",
+            "date": "Summer 1988",
+            "title": "Filofax fever",
+            "from": "The Social Committee",
+            "lines": [
+              "Everyone in the office now owns a Filofax. Nobody owns a pen that fits in it.",
+              "Gary in Accounts has three: one for work, one for home, and one to keep track of the other two."
+            ]
+          },
+          {
+            "id": "mobile_phone",
+            "kind": "report",
+            "box": "1991/038",
+            "date": "14 February 1991",
+            "title": "The mobile phone",
+            "from": "Facilities",
+            "to": "Head of Meetings",
+            "lines": [
+              "The company mobile phone has been dropped on Mr Hargreaves' foot.",
+              "The phone is fine. Mr Hargreaves is in plaster.",
+              "The phone weighs about the same as a house brick and gets one bar of signal, on the roof."
+            ]
+          },
+          {
+            "id": "shoulder_pads",
+            "kind": "memo",
+            "box": "1993/102",
+            "date": "8 March 1993",
+            "title": "The lifts",
+            "from": "Facilities",
+            "to": "All staff",
+            "lines": [
+              "Two members of the sales team got their shoulder pads stuck in the lift doors on Monday.",
+              "Please turn sideways, or take the stairs."
+            ]
+          }
+        ]
       },
       {
         "id": "1996",
@@ -6417,7 +6803,63 @@
         "coffeeGems": 85,
         "cashBonus": 0.0,
         "kudosBonus": 0.03,
-        "files": []
+        "files": [
+          {
+            "id": "email",
+            "kind": "memo",
+            "box": "1996/004",
+            "date": "15 January 1996",
+            "title": "Email",
+            "from": "IT Department",
+            "to": "All staff",
+            "lines": [
+              "Everyone now has email! It is a fast, modern way to send a message to anyone in the company.",
+              "Please do not email the person sitting next to you. You can just talk to them."
+            ]
+          },
+          {
+            "id": "millennium_bug",
+            "kind": "memo",
+            "box": "1998/213",
+            "date": "1 December 1998",
+            "title": "The millennium bug",
+            "from": "IT Department",
+            "to": "All staff",
+            "lines": [
+              "At midnight on 31 December 1999, the computers may think it is 1900.",
+              "If this happens, don't panic. Just carry on as though it is 1900. There will be no email, which some of you will enjoy."
+            ]
+          },
+          {
+            "id": "the_bunker",
+            "kind": "report",
+            "box": "2000/001",
+            "date": "4 January 2000",
+            "title": "The bunker",
+            "from": "Facilities",
+            "to": "Head of IT",
+            "lines": [
+              "Gary from Accounts has been living in the basement since Boxing Day.",
+              "He has brought tinned peaches, a camping stove and 400 printouts of his own emails, in case the computers forget them.",
+              "It is now 4 January. Everything is working. Gary will not come out.",
+              "His grandfather, Mr G. Pratt, once complained about an owl. It runs in the family."
+            ]
+          },
+          {
+            "id": "dot_com",
+            "kind": "memo",
+            "box": "2000/058",
+            "date": "3 April 2000",
+            "title": "Going online",
+            "from": "Strategy",
+            "to": "All staff",
+            "lines": [
+              "Synergex is going online! Our new website will sell office supplies to the whole world.",
+              "We have a name, a logo and a sock puppet. We do not yet have any office supplies to sell."
+            ],
+            "sign": "V. Crane"
+          }
+        ]
       },
       {
         "id": "2006",
@@ -6429,7 +6871,62 @@
         "coffeeGems": 95,
         "cashBonus": 0.03,
         "kudosBonus": 0.0,
-        "files": []
+        "files": [
+          {
+            "id": "the_shredder",
+            "kind": "report",
+            "box": "2007/029",
+            "date": "11 July 2007",
+            "title": "The shredder",
+            "from": "Facilities",
+            "to": "Health & Safety",
+            "lines": [
+              "At 3.10pm the shredder on floor 10 ate Gary's tie.",
+              "Gary is fine. The tie is confetti. So are three pages of the annual report, which Gary was holding at the time.",
+              "Ties are to be tucked in near the shredder. Gary, this means you."
+            ]
+          },
+          {
+            "id": "reply_all",
+            "kind": "memo",
+            "box": "2009/140",
+            "date": "2 October 2009",
+            "title": "Reply all",
+            "from": "IT Helpdesk",
+            "to": "All staff",
+            "lines": [
+              "Yesterday an email about a lost stapler went to all 4,000 staff.",
+              "900 of you replied to all, asking to be taken off the list. Then 300 replied to all, asking everyone to stop replying to all.",
+              "The email system has been asleep since lunchtime. So has the stapler."
+            ],
+            "sign": "Dev, IT Helpdesk"
+          },
+          {
+            "id": "awayday",
+            "kind": "newsletter",
+            "box": "2012/066",
+            "date": "June 2012",
+            "title": "Awayday number 142",
+            "from": "The Social Committee",
+            "lines": [
+              "Our 142nd awayday was held in a field near Swindon. Teams built a raft out of lanyards.",
+              "The raft sank. Morale is high, according to the survey, which everyone filled in on the coach home."
+            ]
+          },
+          {
+            "id": "lanyards",
+            "kind": "memo",
+            "box": "2014/093",
+            "date": "17 March 2014",
+            "title": "Lanyards",
+            "from": "Facilities",
+            "to": "All staff",
+            "lines": [
+              "Everyone must wear their lanyard at all times, so we know who you are.",
+              "Please stop swapping lanyards for a laugh. There are currently three people called Gary in the building, and only one of them is Gary."
+            ]
+          }
+        ]
       },
       {
         "id": "2016",
@@ -6441,7 +6938,61 @@
         "coffeeGems": 105,
         "cashBonus": 0.05,
         "kudosBonus": 0.05,
-        "files": []
+        "files": [
+          {
+            "id": "hot_desks",
+            "kind": "memo",
+            "box": "2017/011",
+            "date": "9 January 2017",
+            "title": "Hot desks",
+            "from": "Facilities",
+            "to": "All staff",
+            "lines": [
+              "From Monday, nobody has their own desk. Just sit anywhere!",
+              "Please stop leaving your coat on a desk at 7am to save it. That isn't hot-desking, Gary, it's camping."
+            ]
+          },
+          {
+            "id": "beanbags",
+            "kind": "newsletter",
+            "box": "2018/054",
+            "date": "Spring 2018",
+            "title": "The breakout zone",
+            "from": "The Social Committee",
+            "lines": [
+              "The new breakout zone has forty beanbags.",
+              "So far nobody has managed to get out of one in time for their next meeting. Please allow ten minutes."
+            ]
+          },
+          {
+            "id": "synergy_workshop",
+            "kind": "report",
+            "box": "2020/017",
+            "date": "26 February 2020",
+            "title": "The synergy workshop",
+            "from": "Strategy",
+            "to": "The Board",
+            "lines": [
+              "Results: 312 sticky notes, nine parking lots and one new word, synergise-ability.",
+              "Nobody knows what it means, but everyone agreed it was important."
+            ]
+          },
+          {
+            "id": "the_strategy",
+            "kind": "memo",
+            "box": "2025/001",
+            "date": "6 January 2025",
+            "title": "The strategy",
+            "from": "Chief Strategy Officer",
+            "to": "All staff",
+            "lines": [
+              "Thank you all for reading our new five-year strategy.",
+              "On average, people got to page 3 of 214. Only one person read it to the end: Ambrose in Archives, who then filed it in the basement.",
+              "Which is where you are now."
+            ],
+            "sign": "V. Crane"
+          }
+        ]
       }
     ]
   }
