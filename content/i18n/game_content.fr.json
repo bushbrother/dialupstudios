@@ -1,5 +1,5 @@
 {
- "_contentVersion": 33,
+ "_contentVersion": 34,
  "ranks.1.title": "Stagiaire de troisième",
  "ranks.1.flavour": "Une chaise empruntée et un badge.",
  "ranks.2.title": "Porteur de thé",
@@ -1421,6 +1421,8 @@
  "whatsNew.0.1.199.items.16": "Voici Stan, l'agent d'entretien, près de la porte",
  "whatsNew.0.1.267.items.1": "Les nouveautés de Stan renvoient maintenant à l'historique complet des mises à jour",
  "whatsNew.0.1.267.items.2": "Retouches visuelles et corrections de bugs",
+ "whatsNew.0.1.291.items.1": "Discuter avec n’importe quel collègue compte désormais pour les objectifs de discussion, pas seulement les managers",
+ "whatsNew.0.1.291.items.2": "Retouches visuelles et corrections de bugs",
  "whatsNew.0.1.289.items.1": "Les tasses sales : rapportes-en 10 au panier à vaisselle pour des trombones dorés et des Kudos de bureau",
  "whatsNew.0.1.289.items.2": "Objectifs de la semaine : trois nouveaux chaque lundi sur le tableau du hall",
  "whatsNew.0.1.289.items.3": "Temps d’absence dans Carrière : combien de temps ton équipe travaille sans toi",

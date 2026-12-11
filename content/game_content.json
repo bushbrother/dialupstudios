@@ -1,10 +1,18 @@
 {
   "schemaVersion": 3,
-  "contentVersion": 33,
+  "contentVersion": 34,
   "gameTitle": "Out of Office",
   "company": "Synergex plc",
   "betaTestersBeforeUtc": "2026-11-27T15:50:00Z",
   "whatsNew": [
+    {
+      "version": "0.1.291",
+      "date": "2026-12-07",
+      "items": [
+        "Chatting to any colleague now counts towards chat targets, not just managers",
+        "Visual tweaks and bug fixes"
+      ]
+    },
     {
       "version": "0.1.289",
       "date": "2026-12-06",
