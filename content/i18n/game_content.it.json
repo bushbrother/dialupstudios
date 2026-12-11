@@ -1,5 +1,5 @@
 {
- "_contentVersion": 34,
+ "_contentVersion": 35,
  "ranks.1.title": "Ragazzo in stage",
  "ranks.1.flavour": "Una sedia in prestito e un badge.",
  "ranks.2.title": "Portatore di tè",
@@ -1423,6 +1423,11 @@
  "whatsNew.0.1.267.items.2": "Ritocchi grafici e correzioni di bug",
  "whatsNew.0.1.291.items.1": "Chiacchierare con qualsiasi collega ora conta per gli obiettivi di chiacchiere, non solo con i manager",
  "whatsNew.0.1.291.items.2": "Ritocchi grafici e correzioni di bug",
+ "whatsNew.0.1.345.items.1": "L’archivio nel seminterrato è aperto: arriva al piano 20 e Stan vorrà scambiare due parole",
+ "whatsNew.0.1.345.items.2": "Cose da toccare: lampade, sedie, monitor, finestre e altro in tutto l’ufficio",
+ "whatsNew.0.1.345.items.3": "Nuove classifiche: gare che ripartono ogni settimana e un Albo d’oro",
+ "whatsNew.0.1.345.items.4": "Due nuovi obiettivi",
+ "whatsNew.0.1.345.items.5": "Ritocchi grafici e correzioni di bug",
  "whatsNew.0.1.289.items.1": "Tazze sporche: riportane 10 nel cestello dei piatti per graffette dorate e Kudos d’ufficio",
  "whatsNew.0.1.289.items.2": "Obiettivi settimanali: tre nuovi obiettivi sulla lavagna dell’atrio ogni lunedì",
  "whatsNew.0.1.289.items.3": "Tempo di assenza in Carriera: quanto lavora la tua squadra mentre non ci sei",

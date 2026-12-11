@@ -1,10 +1,21 @@
 {
   "schemaVersion": 3,
-  "contentVersion": 34,
+  "contentVersion": 35,
   "gameTitle": "Out of Office",
   "company": "Synergex plc",
   "betaTestersBeforeUtc": "2026-11-27T15:50:00Z",
   "whatsNew": [
+    {
+      "version": "0.1.345",
+      "date": "2026-12-11",
+      "items": [
+        "The basement archive is open: reach floor 20 and Stan will have a word",
+        "Things to poke: lamps, chairs, monitors, windows and more around the office",
+        "New-look leaderboards: weekly races that start again every week, plus a Hall of Fame",
+        "Two new achievements",
+        "Visual tweaks and bug fixes"
+      ]
+    },
     {
       "version": "0.1.291",
       "date": "2026-12-07",

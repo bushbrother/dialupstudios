@@ -1,5 +1,5 @@
 {
- "_contentVersion": 34,
+ "_contentVersion": 35,
  "ranks.1.title": "Stagiaire de troisième",
  "ranks.1.flavour": "Une chaise empruntée et un badge.",
  "ranks.2.title": "Porteur de thé",
@@ -1423,6 +1423,11 @@
  "whatsNew.0.1.267.items.2": "Retouches visuelles et corrections de bugs",
  "whatsNew.0.1.291.items.1": "Discuter avec n’importe quel collègue compte désormais pour les objectifs de discussion, pas seulement les managers",
  "whatsNew.0.1.291.items.2": "Retouches visuelles et corrections de bugs",
+ "whatsNew.0.1.345.items.1": "Les archives du sous-sol sont ouvertes : atteins l’étage 20 et Stan aura deux mots à te dire",
+ "whatsNew.0.1.345.items.2": "Des choses à tripoter : lampes, chaises, écrans, fenêtres et plus encore dans tout le bureau",
+ "whatsNew.0.1.345.items.3": "Nouveaux classements : des courses qui repartent chaque semaine, et un Panthéon",
+ "whatsNew.0.1.345.items.4": "Deux nouveaux succès",
+ "whatsNew.0.1.345.items.5": "Retouches visuelles et corrections de bugs",
  "whatsNew.0.1.289.items.1": "Les tasses sales : rapportes-en 10 au panier à vaisselle pour des trombones dorés et des Kudos de bureau",
  "whatsNew.0.1.289.items.2": "Objectifs de la semaine : trois nouveaux chaque lundi sur le tableau du hall",
  "whatsNew.0.1.289.items.3": "Temps d’absence dans Carrière : combien de temps ton équipe travaille sans toi",
