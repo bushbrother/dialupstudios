@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "contentVersion": 35,
+  "contentVersion": 36,
   "gameTitle": "Out of Office",
   "company": "Synergex plc",
   "betaTestersBeforeUtc": "2026-11-27T15:50:00Z",
@@ -2680,7 +2680,7 @@
   "floors": [
     {
       "floor": 1,
-      "name": "Basement Kitchen",
+      "name": "The Kitchen",
       "theme": "SUPPORT",
       "jobId": "tea",
       "manager": {
@@ -4584,11 +4584,11 @@
       {
         "who": "hr",
         "stage": "tea",
-        "text": "Everything, eventually. Thirty floors, 150 promotions. You start in the basement."
+        "text": "Everything, eventually. Thirty floors, 150 promotions. You start in the kitchen."
       },
       {
         "who": "you",
-        "text": "The basement?"
+        "text": "The kitchen?"
       },
       {
         "who": "hr",
@@ -4604,7 +4604,7 @@
       },
       {
         "who": "you",
-        "text": "And how do I get out of the basement?"
+        "text": "And how do I get out of the kitchen?"
       },
       {
         "who": "hr",
@@ -4622,7 +4622,7 @@
       {
         "who": "hr",
         "stage": "tea",
-        "text": "Right. Doreen's expecting you downstairs. Mind the good mugs."
+        "text": "Right. Doreen's expecting you upstairs. Mind the good mugs."
       }
     ]
   },
@@ -5967,10 +5967,10 @@
     },
     {
       "id": "doreen_tea",
-      "owner": "Doreen in the Basement Kitchen",
+      "owner": "Doreen in the Kitchen",
       "notify": "Doreen has lost her tea things. Without them there's no eleven o'clock round.",
       "intro": [
-        "Doreen in the Basement Kitchen has lost her tea things.",
+        "Doreen in the Kitchen has lost her tea things.",
         "No tea things, no eleven o'clock round. People are getting twitchy."
       ],
       "thanks": "Doreen's tea round is back on. She's saved you the last custard cream.",
