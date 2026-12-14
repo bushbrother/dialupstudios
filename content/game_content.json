@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "contentVersion": 36,
+  "contentVersion": 37,
   "gameTitle": "Out of Office",
   "company": "Synergex plc",
   "betaTestersBeforeUtc": "2026-11-27T15:50:00Z",
@@ -5114,6 +5114,7 @@
       "startUtc": "2027-02-09T00:00:00Z",
       "endUtc": "2027-02-23T00:00:00Z",
       "bannerColor": "#E8405A",
+      "theme": "valentine",
       "cashMult": 1.0,
       "kudosMult": 1.5,
       "speedMult": 1.0,
@@ -5268,6 +5269,7 @@
       "startUtc": "2027-03-22T00:00:00Z",
       "endUtc": "2027-04-06T00:00:00Z",
       "bannerColor": "#E9A23B",
+      "theme": "easter",
       "cashMult": 1.25,
       "kudosMult": 1.0,
       "speedMult": 1.0,
