@@ -1,5 +1,5 @@
 {
- "_contentVersion": 37,
+ "_contentVersion": 38,
  "ranks.1.title": "Chaval de prácticas",
  "ranks.1.flavour": "Una silla prestada y una acreditación.",
  "ranks.2.title": "Recadero del té",
@@ -1424,6 +1424,9 @@
  "whatsNew.0.1.267.items.2": "Retoques visuales y corrección de errores",
  "whatsNew.0.1.291.items.1": "Charlar con cualquier compañero ahora cuenta para los objetivos de charla, no solo con los jefes",
  "whatsNew.0.1.291.items.2": "Mejoras visuales y corrección de errores",
+ "whatsNew.0.1.359.items.1": "Caminar más natural: ahora todos en la oficina dan pasos de verdad, y caminan hacia ti o se alejan por la planta",
+ "whatsNew.0.1.359.items.2": "Un nuevo objetivo semanal: devolver tazas sucias",
+ "whatsNew.0.1.359.items.3": "Mejoras visuales y corrección de errores",
  "whatsNew.0.1.345.items.1": "El archivo del sótano está abierto: llega a la planta 20 y Stan querrá hablar contigo",
  "whatsNew.0.1.345.items.2": "Cosas que tocar: lámparas, sillas, monitores, ventanas y más por toda la oficina",
  "whatsNew.0.1.345.items.3": "Nuevas clasificaciones: carreras que empiezan de nuevo cada semana y un Salón de la fama",

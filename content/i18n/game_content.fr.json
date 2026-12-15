@@ -1,5 +1,5 @@
 {
- "_contentVersion": 37,
+ "_contentVersion": 38,
  "ranks.1.title": "Stagiaire de troisième",
  "ranks.1.flavour": "Une chaise empruntée et un badge.",
  "ranks.2.title": "Porteur de thé",
@@ -1423,6 +1423,9 @@
  "whatsNew.0.1.267.items.2": "Retouches visuelles et corrections de bugs",
  "whatsNew.0.1.291.items.1": "Discuter avec n’importe quel collègue compte désormais pour les objectifs de discussion, pas seulement les managers",
  "whatsNew.0.1.291.items.2": "Retouches visuelles et corrections de bugs",
+ "whatsNew.0.1.359.items.1": "Une démarche plus fluide : tout le bureau marche enfin comme il faut, et vient vers toi ou s’éloigne dans l’étage",
+ "whatsNew.0.1.359.items.2": "Un nouvel objectif de la semaine : rapporter des tasses sales",
+ "whatsNew.0.1.359.items.3": "Retouches visuelles et corrections de bugs",
  "whatsNew.0.1.345.items.1": "Les archives du sous-sol sont ouvertes : atteins l’étage 20 et Stan aura deux mots à te dire",
  "whatsNew.0.1.345.items.2": "Des choses à tripoter : lampes, chaises, écrans, fenêtres et plus encore dans tout le bureau",
  "whatsNew.0.1.345.items.3": "Nouveaux classements : des courses qui repartent chaque semaine, et un Panthéon",

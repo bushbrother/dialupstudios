@@ -1,10 +1,19 @@
 {
   "schemaVersion": 3,
-  "contentVersion": 37,
+  "contentVersion": 38,
   "gameTitle": "Out of Office",
   "company": "Synergex plc",
   "betaTestersBeforeUtc": "2026-11-27T15:50:00Z",
   "whatsNew": [
+    {
+      "version": "0.1.359",
+      "date": "2026-12-14",
+      "items": [
+        "Smoother walking: everyone in the office steps properly now, and walks towards you or away up the floor",
+        "A new weekly target: bring back dirty mugs",
+        "Visual tweaks and bug fixes"
+      ]
+    },
     {
       "version": "0.1.345",
       "date": "2026-12-11",
