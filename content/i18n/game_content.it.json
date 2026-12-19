@@ -1,5 +1,5 @@
 {
- "_contentVersion": 38,
+ "_contentVersion": 39,
  "ranks.1.title": "Ragazzo in stage",
  "ranks.1.flavour": "Una sedia in prestito e un badge.",
  "ranks.2.title": "Portatore di tè",
@@ -1423,6 +1423,9 @@
  "whatsNew.0.1.267.items.2": "Ritocchi grafici e correzioni di bug",
  "whatsNew.0.1.291.items.1": "Chiacchierare con qualsiasi collega ora conta per gli obiettivi di chiacchiere, non solo con i manager",
  "whatsNew.0.1.291.items.2": "Ritocchi grafici e correzioni di bug",
+ "whatsNew.0.1.379.items.1": "È arrivata la posta! Smista il sacco del giorno alla reception, con tre nuovi obiettivi e una classifica",
+ "whatsNew.0.1.379.items.2": "Finestre pop-up ridisegnate",
+ "whatsNew.0.1.379.items.3": "Ritocchi grafici e correzioni di bug",
  "whatsNew.0.1.359.items.1": "Camminata più fluida: ora tutti in ufficio camminano come si deve, anche verso di te o allontanandosi lungo il piano",
  "whatsNew.0.1.359.items.2": "Un nuovo obiettivo settimanale: riportare le tazze sporche",
  "whatsNew.0.1.359.items.3": "Ritocchi grafici e correzioni di bug",

@@ -1,10 +1,19 @@
 {
   "schemaVersion": 3,
-  "contentVersion": 38,
+  "contentVersion": 39,
   "gameTitle": "Out of Office",
   "company": "Synergex plc",
   "betaTestersBeforeUtc": "2026-11-27T15:50:00Z",
   "whatsNew": [
+    {
+      "version": "0.1.379",
+      "date": "2026-12-19",
+      "items": [
+        "The post's in! Sort the day's mail sack by reception, with three new achievements and a leaderboard",
+        "Redesigned popup menus",
+        "Visual tweaks and bug fixes"
+      ]
+    },
     {
       "version": "0.1.359",
       "date": "2026-12-14",

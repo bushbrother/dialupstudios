@@ -1,5 +1,5 @@
 {
- "_contentVersion": 38,
+ "_contentVersion": 39,
  "ranks.1.title": "Schulpraktikant",
  "ranks.1.flavour": "Ein geliehener Stuhl und ein Ausweisband.",
  "ranks.2.title": "Teebote",
@@ -1417,6 +1417,9 @@
  "whatsNew.0.1.267.items.2": "Optische Verbesserungen und Fehlerbehebungen",
  "whatsNew.0.1.291.items.1": "Plaudern mit jedem Kollegen zählt jetzt für Plauder-Ziele, nicht nur mit Managern",
  "whatsNew.0.1.291.items.2": "Optische Verbesserungen und Fehlerbehebungen",
+ "whatsNew.0.1.379.items.1": "Die Post ist da! Sortier den Postsack am Empfang, mit drei neuen Erfolgen und einer Bestenliste",
+ "whatsNew.0.1.379.items.2": "Neu gestaltete Pop-up-Fenster",
+ "whatsNew.0.1.379.items.3": "Optische Verbesserungen und Fehlerbehebungen",
  "whatsNew.0.1.359.items.1": "Flüssigeres Gehen: Alle im Büro laufen jetzt richtig, auch auf dich zu oder von dir weg durch die Etage",
  "whatsNew.0.1.359.items.2": "Ein neues Wochenziel: schmutzige Tassen zurückbringen",
  "whatsNew.0.1.359.items.3": "Optische Verbesserungen und Fehlerbehebungen",
