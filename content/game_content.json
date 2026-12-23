@@ -1,10 +1,19 @@
 {
   "schemaVersion": 3,
-  "contentVersion": 39,
+  "contentVersion": 40,
   "gameTitle": "Out of Office",
   "company": "Synergex plc",
   "betaTestersBeforeUtc": "2026-11-27T15:50:00Z",
   "whatsNew": [
+    {
+      "version": "0.1.427",
+      "date": "2026-12-23",
+      "items": [
+        "A new-look Kudos bar, with your rank on a brass badge",
+        "The basement archive gets a makeover, with a big red buzzer to hurry the temps",
+        "Visual tweaks and bug fixes"
+      ]
+    },
     {
       "version": "0.1.379",
       "date": "2026-12-19",
