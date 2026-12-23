@@ -1,5 +1,5 @@
 {
- "_contentVersion": 39,
+ "_contentVersion": 40,
  "ranks.1.title": "Schulpraktikant",
  "ranks.1.flavour": "Ein geliehener Stuhl und ein Ausweisband.",
  "ranks.2.title": "Teebote",
@@ -1417,6 +1417,9 @@
  "whatsNew.0.1.267.items.2": "Optische Verbesserungen und Fehlerbehebungen",
  "whatsNew.0.1.291.items.1": "Plaudern mit jedem Kollegen zählt jetzt für Plauder-Ziele, nicht nur mit Managern",
  "whatsNew.0.1.291.items.2": "Optische Verbesserungen und Fehlerbehebungen",
+ "whatsNew.0.1.427.items.1": "Eine neu gestaltete Kudos-Leiste, mit deinem Rang auf einem Messingschild",
+ "whatsNew.0.1.427.items.2": "Das Archiv im Keller wurde aufgemöbelt, mit einem großen roten Buzzer, um die Aushilfen anzutreiben",
+ "whatsNew.0.1.427.items.3": "Optische Verbesserungen und Fehlerbehebungen",
  "whatsNew.0.1.379.items.1": "Die Post ist da! Sortier den Postsack am Empfang, mit drei neuen Erfolgen und einer Bestenliste",
  "whatsNew.0.1.379.items.2": "Neu gestaltete Pop-up-Fenster",
  "whatsNew.0.1.379.items.3": "Optische Verbesserungen und Fehlerbehebungen",

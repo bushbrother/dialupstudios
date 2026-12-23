@@ -1,5 +1,5 @@
 {
- "_contentVersion": 39,
+ "_contentVersion": 40,
  "ranks.1.title": "Stagiaire de troisième",
  "ranks.1.flavour": "Une chaise empruntée et un badge.",
  "ranks.2.title": "Porteur de thé",
@@ -1423,6 +1423,9 @@
  "whatsNew.0.1.267.items.2": "Retouches visuelles et corrections de bugs",
  "whatsNew.0.1.291.items.1": "Discuter avec n’importe quel collègue compte désormais pour les objectifs de discussion, pas seulement les managers",
  "whatsNew.0.1.291.items.2": "Retouches visuelles et corrections de bugs",
+ "whatsNew.0.1.427.items.1": "Une barre de Kudos relookée, avec ton rang sur un badge en laiton",
+ "whatsNew.0.1.427.items.2": "Les archives du sous-sol font peau neuve, avec un gros buzzer rouge pour presser les intérimaires",
+ "whatsNew.0.1.427.items.3": "Retouches visuelles et corrections de bugs",
  "whatsNew.0.1.379.items.1": "Le courrier est là ! Trie le sac du jour à l’accueil, avec trois nouveaux succès et un classement",
  "whatsNew.0.1.379.items.2": "Des fenêtres pop-up repensées",
  "whatsNew.0.1.379.items.3": "Retouches visuelles et corrections de bugs",

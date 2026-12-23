@@ -1,5 +1,5 @@
 {
- "_contentVersion": 39,
+ "_contentVersion": 40,
  "ranks.1.title": "Chaval de prácticas",
  "ranks.1.flavour": "Una silla prestada y una acreditación.",
  "ranks.2.title": "Recadero del té",
@@ -1424,6 +1424,9 @@
  "whatsNew.0.1.267.items.2": "Retoques visuales y corrección de errores",
  "whatsNew.0.1.291.items.1": "Charlar con cualquier compañero ahora cuenta para los objetivos de charla, no solo con los jefes",
  "whatsNew.0.1.291.items.2": "Mejoras visuales y corrección de errores",
+ "whatsNew.0.1.427.items.1": "Una barra de Kudos renovada, con tu rango en una placa de latón",
+ "whatsNew.0.1.427.items.2": "El archivo del sótano estrena imagen, con un gran pulsador rojo para meter prisa a los temporales",
+ "whatsNew.0.1.427.items.3": "Mejoras visuales y corrección de errores",
  "whatsNew.0.1.379.items.1": "¡Ha llegado el correo! Clasifica el saco del día en recepción, con tres logros nuevos y una clasificación",
  "whatsNew.0.1.379.items.2": "Ventanas emergentes rediseñadas",
  "whatsNew.0.1.379.items.3": "Mejoras visuales y corrección de errores",
